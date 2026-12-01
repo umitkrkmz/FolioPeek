@@ -100,6 +100,8 @@ ve dışa aktarmak her zaman ücretsizdir).
   çıkarın; desteleri kablolarla **Sonuç** kartına bağlayarak sırayı kurun; Ctrl + S ile kaydedin.
   Tuval klavyeyle de kullanılır: Tab desteler, ← → sayfalar arasında gezinir; Enter desteyi sonuca bağlar ya da ayırır;
   X seçili sayfalardan yeni deste yapar; R / Shift + R döndürür; Delete çıkarır.
+- **Otomatik dizilim** desteleri satırlara dizer. Araç çubuğundaki **Çıktı sırası** panelini açarak dosya adına göre arayın,
+  çıktı sayfalarını kontrol edin ve desteleri hedef sıraya taşıyın. Eklenemeyen dosyalar listelenir.
 
 Birleştirmede içindekiler, belge içi bağlantılar, form alanları ve notlar korunur.
 
@@ -111,7 +113,9 @@ Birleştirmede içindekiler, belge içi bağlantılar, form alanları ve notlar 
 
 ### Görseller
 
-- **Görsellerden PDF…** (*Dosya*): PNG, JPEG ve BMP görsellerden yeni bir PDF.
+- *Dosya →* **Görsellerden PDF…** ile PNG, JPEG ve BMP görsellerden PDF oluşturun. Windows'ta bir yazı tanıma dili yüklüyse
+  **Yazıları seçilebilir ve aranabilir yap** varsayılan olarak açıktır. Çıktıda görselin üzerindeki yazıyı seçebilir,
+  Ctrl + C ile kopyalayabilir ve Ctrl + F ile arayabilirsiniz.
 - **Sayfaları görsel olarak kaydet…**: tüm sayfalar, bu sayfa, seçili sayfalar ya da bir aralık (örnek: `1-3, 5, 8-`);
   PNG veya JPEG, 150 ya da 300 DPI; isterseniz notlarla birlikte.
 
@@ -152,11 +156,13 @@ Pro, iş belgeleriyle uğraşanlar için **tek seferlik** bir satın almadır; a
 - **Başka bir bilgisayarda ya da yeniden kurduktan sonra:** aynı Microsoft hesabıyla Store'a girin; *PRO → Satın alımı
   geri yükle* ya da *Ayarlar → Pro → Satın alımı geri yükle*.
 - **Pro araçlar** (araç çubuğundaki *Pro araçlar* ve *Araçlar* menüsü):
-  - **Karart:** gizlenecek alanları sayfalar üzerinde sürükleyerek işaretleyin (sağ tık bir işareti siler), sonra
-    **Karartmayı uygula…**. Altındaki metin, çizim ve görseller dosyadan gerçekten silinir ve sonuç denetlenir.
-    İşaretli sayfalar görüntüye dönüşür; alan dışındaki metin aranabilir kalır. Sonuç yeni bir dosyaya kaydedilir.
-  - **Yazı tanıma:** *Bu sayfanın yazısını kopyala* ve *Taranmış PDF'i aranabilir yap…*. Windows'un kendi yazı
-    tanımasıyla, çevrimdışı çalışır; dil *Ayarlar → Yazı tanıma*'dan seçilir.
+  - **Karart** aracıyla gizlenecek alanları sürükleyerek işaretleyin. Sağ tıklayarak bir işareti kaldırabilirsiniz. Metni
+    seçip sağ tıkladığınızda **Seçili metni karart** seçeneğini de kullanabilirsiniz. **Karartmayı uygula…** işaretli içeriği
+    kaldırır, sonucu yeni bir PDF'ye kaydeder ve denetler. İşaretli sayfalar görüntüye dönüşür. Alanın dışındaki metin
+    aranabilir, bağlantılar tıklanabilir kalır.
+  - **Yazı tanıma** Windows'un yerel yazı tanıma dillerini kullanır. *Bu sayfanın yazısını kopyala* ile metni alın.
+    *Taranmış PDF'i aranabilir yap…* ile görünümü koruyarak görünmez ve seçilebilir bir metin katmanı ekleyin. Yüklü dilleri
+    *Ayarlar → Yazı tanıma* bölümünde görebilirsiniz.
   - **Parola ve gizlilik:** belgeyi parolayla koruyun (AES-128), parolayı kaldırın ya da başlık, yazar gibi gizli
     bilgileri silin. Hepsi yeni bir kopya kaydeder; açık belge değişmez.
   - **Filigran ve sayfa numarası:** filigran, sayfa numarası, üst ve alt bilgi; önizlemeli.
@@ -170,6 +176,8 @@ tarayıcınızı açar. Pro satın alma ve geri yükleme işlemlerini Microsoft
 Store yapar. Tüm ayrıntılar: [Gizlilik politikası](PRIVACY.md).
 
 ### Sorun giderme
+
+Teknik hata kayıtlarını görmek için *Ayarlar → Genel → Hata günlüğü* satırındaki **Günlüğü aç** düğmesini kullanın.
 
 <details>
 <summary><b>Belge açılmıyor ya da bazı sayfalar boş görünüyor</b></summary>
@@ -189,8 +197,8 @@ izin parolası gerekir.
 <details>
 <summary><b>Yazı tanıma çalışmıyor ya da "yüklü dil yok" diyor</b></summary>
 
-Windows'un yazı tanıması, belgenin dili için bir dil paketi ister: *Windows Ayarları → Saat ve dil → Dil ve bölge*
-bölümünden o dili ekleyin, sonra FolioPeek'te *Ayarlar → Yazı tanıma*'dan seçin.
+Windows'un yazı tanıması için belgenin dilini *Windows Ayarları → Saat ve dil → Dil ve bölge* bölümünden yazı tanıma
+özelliğiyle birlikte ekleyin. Kurulumu FolioPeek'te *Ayarlar → Yazı tanıma* bölümünden kontrol edebilirsiniz.
 </details>
 
 <details>
@@ -339,6 +347,8 @@ Two ways, both free:
   decks to the **Result** card with cables to set the order, and save with Ctrl + S.
   The board also works with the keyboard: Tab moves between decks, ← → between pages; Enter links a deck to the result
   or unlinks it; X makes a new deck from the chosen pages; R / Shift + R turns them; Delete removes them.
+- **Tidy up** arranges decks in rows. Open the **Output order** panel from the toolbar to search by file name, check the
+  output pages and move decks to a target position. Files that could not be added are listed.
 
 Merging keeps bookmarks, links inside the document, form fields and notes.
 
@@ -350,7 +360,9 @@ Merging keeps bookmarks, links inside the document, form fields and notes.
 
 ### Images
 
-- **Images to PDF…** (*File*): a new PDF from PNG, JPEG and BMP images.
+- Use *File →* **Images to PDF…** to create a PDF from PNG, JPEG and BMP images. If Windows has a text recognition
+  language installed, **Make text selectable and searchable** is on by default. Select text directly on the image in
+  the output, copy it with Ctrl + C or search it with Ctrl + F.
 - **Save pages as images…**: all pages, this page, the pages chosen in the sidebar or a range (for example `1-3, 5, 8-`);
   PNG or JPEG, 150 or 300 DPI; with or without notes.
 
@@ -392,11 +404,12 @@ Pro is a **one-time** purchase for people who work with business documents; ther
 - **On another PC or after reinstalling:** sign in to the Store with the same Microsoft account, then use
   *PRO → Restore purchase* or *Settings → Pro → Restore purchase*.
 - **Pro tools** (*Pro tools* in the toolbar and the *Tools* menu):
-  - **Redact:** drag across the pages to mark the areas to hide (right-click removes a mark), then
-    **Apply redaction…**. Text, drawings and images under them are really removed from the file, and the result is
-    checked. Marked pages become images; text outside the areas stays searchable. The result is saved as a new file.
-  - **Text recognition:** *Copy this page's text* and *Make a scanned PDF searchable…*. Uses the text recognition built
-    into Windows, offline; choose the language in *Settings → Text recognition*.
+  - Use **Redact** to drag over the areas to hide, or select text and choose **Redact selected text** from the context menu.
+    Right-click a mark to remove it. **Apply redaction…** removes the marked content, saves the result to a new PDF and
+    verifies it. Marked pages become images. Text outside the marked areas stays searchable and links remain clickable.
+  - **Text recognition** uses installed Windows recognition languages. Use *Copy this page's text* to extract text,
+    or *Make a scanned PDF searchable…* to add an invisible, selectable text layer while keeping the page appearance.
+    See installed languages under *Settings → Text recognition*.
   - **Password & privacy:** protect the document with a password (AES-128), remove a password, or delete hidden details
     such as title and author. Each saves a new copy; the open document does not change.
   - **Watermark & page numbers:** watermarks, page numbers, headers and footers, with a preview.
@@ -410,6 +423,8 @@ only when you click it. Buying and restoring Pro is handled by the
 Microsoft Store. Full details: [Privacy policy](PRIVACY.md).
 
 ### Troubleshooting
+
+To see technical error details, use **Open log** in the *Settings → General → Error log* row.
 
 <details>
 <summary><b>A document does not open, or some pages look blank</b></summary>
@@ -429,8 +444,8 @@ document's permissions password.
 <details>
 <summary><b>Text recognition does not work, or says no language is installed</b></summary>
 
-Windows' text recognition needs a language pack for the document's language: add that language under
-*Windows Settings → Time & language → Language & region*, then choose it in FolioPeek's *Settings → Text recognition*.
+Install the document's language with text recognition under *Windows Settings → Time & language → Language & region*.
+Check which languages are installed under *Settings → Text recognition* in FolioPeek.
 </details>
 
 <details>

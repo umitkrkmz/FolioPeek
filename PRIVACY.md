@@ -1,6 +1,6 @@
 # FolioPeek — Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 2026-11-24
+Son güncelleme / Last updated: 2026-12-01
 
 [Türkçe](#türkçe) · [English](#english)
 
@@ -23,7 +23,7 @@ Son güncelleme / Last updated: 2026-11-24
 * **Not yazarı:** Ayarlar'a bir ad yazarsanız, eklediğiniz notlara yazar olarak bu ad yazılır ve kaydettiğiniz belgeyle birlikte gider. Boş bırakabilirsiniz.
 * **Belge özellikleri:** Başlık, yazar gibi bilgiler belgenin kendisinden okunur. Pro ile düzenlediğiniz ya da temizlediğiniz bilgiler yalnızca sizin kaydettiğiniz yeni dosyaya yazılır.
 * **Pano:** "Kopyala" dediğinizde seçili metin ya da alan yalnızca Windows panosuna yazılır.
-* **Yazı tanıma:** Windows'ta yüklü yazı tanıma dil paketleri kullanılır. Eksik bir dil paketi için FolioPeek yalnızca Windows'un dil ayarlarını açar.
+* **Yazı tanıma** bilgisayarınızda, Windows'ta yüklü dil paketleriyle çalışır. Görsellerden PDF oluştururken yazı tanımayı açtığınızda veya taranmış bir PDF'yi aranabilir yaptığınızda, tanınan yazı seçtiğiniz çıktı dosyasına görünmez bir metin katmanı olarak eklenir. Yüklü dilleri FolioPeek ayarlarından kontrol edebilir ve eksik dilleri Windows ayarlarından ekleyebilirsiniz.
 * **Web'de ara:** Seçili metne sağ tıklayıp *Bing / Google / DuckDuckGo ile ara*'yı seçtiğinizde, seçili metnin başı (en fazla 200 karakter) arama adresine yazılıp varsayılan tarayıcınızda açılır. Aramayı tarayıcınız ve seçtiğiniz arama motoru yapar, yalnızca siz tıkladığınızda; FolioPeek'in kendisi yine internete bağlanmaz.
 * **Notlarım:** "Notlarıma kaydet" ile kaydettiğiniz alıntılar, dosya yolu, sayfa numarası ve yorumlarınız yalnızca bu bilgisayarda tutulur. Dışa aktardığınızda yalnızca sizin seçtiğiniz dosyaya yazılır.
 
@@ -34,7 +34,7 @@ Hepsi `%LOCALAPPDATA%\FolioPeek` klasöründe, yalnızca bu bilgisayardadır:
 * **settings.json — ayarlar:** dil, tema ve vurgu rengi, okuma modu, yakınlaştırma, not renkleri ve not yazarı adı, seçtiğiniz arama motoru; son açılan belgelerin yolları ve açılma zamanları; isterseniz son kalınan sayfalar ve açık sekmeler; uygulamayı değerlendirmenizin bir kez sorulması için kaç işin başarıyla bittiğini ve sorulup sorulmadığını tutan küçük bir sayaç.
 * **license.dat — Pro lisans önbelleği:** Pro eklentisini satın aldıysanız, uygulamanın çevrimdışı da Pro olarak açılabilmesi için lisans durumu Windows Veri Koruma API'si (DPAPI) ile şifrelenerek saklanır.
 * **notebook.json — Notlarım:** kaydettiğiniz alıntılar, yorumlarınız, alıntının geldiği dosyanın yolu ve sayfası. Notlarım penceresinden tek tek silebilirsiniz.
-* **error.log — hata günlüğü:** Beklenmeyen bir hata olursa yalnızca teknik hata ayrıntıları yazılır; belge içeriği asla yazılmaz.
+* **error.log — hata günlüğü** beklenmeyen hataların teknik ayrıntılarını tutar ve belge içeriğini kaydetmez. Günlüğü *Ayarlar → Genel* bölümünden açabilirsiniz.
 
 Son açılanlar listesini Ayarlar'dan temizleyebilirsiniz. Microsoft Store sürümünde bu klasör uygulamaya özeldir ve uygulamayı kaldırdığınızda Windows tarafından silinir.
 
@@ -77,7 +77,7 @@ Bu politika, yeni bir yetki ya da veri işleme eklendiğinde güncellenir ve en 
 * **Note author:** If you enter a name in Settings, it is written as the author of the notes you add and travels with the document you save. You can leave it empty.
 * **Document properties:** Information such as title and author is read from the document itself. Values you edit or clear with Pro are written only to the new file you save.
 * **Clipboard:** When you copy, the selected text or area goes only to the Windows clipboard.
-* **Text recognition:** The text recognition language packs installed in Windows are used. For a missing pack, FolioPeek only opens Windows' language settings.
+* **Text recognition** runs on your PC using the language packs installed in Windows. When you enable text recognition for image-to-PDF conversion or make a scanned PDF searchable, recognized text is added as an invisible text layer in the output file you choose. Check installed languages in FolioPeek and add missing languages in Windows Settings.
 * **Search the web:** When you right-click selected text and choose *Search Bing / Google / DuckDuckGo for…*, the start of the selection (at most 200 characters) is put into the search address and opened in your default browser. Your browser and the search engine you chose do the search, only when you click; FolioPeek itself still never goes online.
 * **My notes:** Quotes you save with "Save to my notes", with the file path, page number and your comments, are kept only on this PC. When you export them, they are written only to the file you choose.
 
@@ -88,7 +88,7 @@ All of it lives in `%LOCALAPPDATA%\FolioPeek`, on this PC only:
 * **settings.json — settings:** language, theme and accent colour, reading mode, zoom, note colours and the note author name, your search engine; paths of recently opened documents and when they were opened; if you choose, the last page you read and the open tabs; a small counter of finished jobs and whether you have been asked, so that rating the app is asked only once.
 * **license.dat — Pro license cache:** If you bought the Pro add-on, its status is encrypted with the Windows Data Protection API (DPAPI) so the app can open as Pro offline too.
 * **notebook.json — My notes:** the quotes you saved, your comments, and the path and page of the file each quote came from. You can delete them one by one in the My notes window.
-* **error.log — error log:** If an unexpected error occurs, only technical error details are written; document content is never logged.
+* **error.log — error log** stores technical details about unexpected errors. You can open the log under *Settings → General*. Document content is excluded from the log.
 
 You can clear the recent documents list in Settings. In the Microsoft Store version this folder belongs to the app and Windows removes it when you uninstall FolioPeek.
 

@@ -14,7 +14,7 @@ Open, annotate, sign and merge · Entirely on this PC
 &nbsp;
 <a href="https://apps.microsoft.com/detail/9N345C2XQVXB?mode=direct"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft"></a>
 
-[Türkçe](#türkçe) · [English](#english) · [Destek / Support](SUPPORT.md) · [Gizlilik / Privacy](PRIVACY.md)
+[Türkçe](#türkçe) · [English](#english) · [Değişiklikler / Changelog](CHANGELOG.md) · [Destek / Support](SUPPORT.md) · [Gizlilik / Privacy](PRIVACY.md)
 
 </div>
 
@@ -35,9 +35,9 @@ ya da abonelik ödemeniz gerekmez.
 - **Hızlı okuma:** sekmeler, içindekiler, Ctrl + F ile arama; Özgün, Koyu ve Sepya okuma modları
 - **Not alma:** vurgulama, serbest çizim ve metin notu; renkler sayfanın üstündeki kapsülde, bir tık uzakta
 - **Doldur ve imzala:** formları doldurun; imzanızı çizin, yazın ya da bir fotoğraftan ekleyin
-- **Birleştirme tuvali:** PDF'leri deste deste yerleştirin, sayfaları desteler arasında sürükleyin, sırayı kablolarla kurun; ya da klasik listeyle tek tıkla birleştirin
+- **Birleştirme tuvali** ile PDF destelerini satırlara dizin, sayfaları desteler arasında sürükleyin ve **Çıktı sırası** panelinden dosyaları bulup taşıyın. Klasik listeyle de birleştirebilirsiniz.
 - **Sayfa düzenleme:** döndürün, sıralayın, silin, ayırın, başka PDF'lerden sayfa ekleyin
-- **Görsellerden PDF**, PDF'ten PNG/JPEG
+- **Görsellerden PDF** oluştururken seçilebilir ve aranabilir yazı ekleyin. Windows'ta yüklü bir yazı tanıma dili gerekir. PDF sayfalarını PNG veya JPEG olarak dışa aktarın.
 - **Belge özellikleri (Ctrl + D):** başlık, yazar, oluşturan uygulama gibi gizli bilgileri görün
 - **Web'de ara:** seçili metni sağ tıkla Bing, Google ya da DuckDuckGo'da arayın
 - **Yazdırma;** her adım Ctrl + Z ile geri alınır
@@ -87,9 +87,9 @@ no subscription.
 - **Fast reading:** tabs, bookmarks, Ctrl + F search; Original, Dark and Sepia reading modes
 - **Notes:** highlights, freehand ink and text notes; colours one click away in the pill above the page
 - **Fill and sign:** fill in forms; draw your signature, type it or add it from a photo
-- **Merge board:** lay out PDFs as decks, drag pages between them, wire the order with cables; or merge with the classic list in one click
+- Arrange PDF decks in rows on the **merge board**, drag pages between decks, and use the **Output order** panel to find and move files. You can also merge with the classic list.
 - **Page editing:** rotate, reorder, delete, extract, insert pages from other PDFs
-- **Images to PDF**, PDF to PNG/JPEG
+- Add selectable, searchable text with **Images to PDF**. This requires a text recognition language installed in Windows. Export PDF pages as PNG or JPEG.
 - **Document properties (Ctrl + D):** see hidden details such as title, author and the app that created the file
 - **Search the web:** right-click selected text to search it on Bing, Google or DuckDuckGo
 - **Printing;** every step can be undone with Ctrl + Z

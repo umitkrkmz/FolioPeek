@@ -9,6 +9,14 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.2.1 — 2026-12-01
+
+- **Görsellerden PDF** ile görseldeki yazıyı seçilebilir, kopyalanabilir ve aranabilir hale getirebilirsiniz. Bunun için Windows'ta yüklü bir yazı tanıma dili gerekir. Pro'da taranmış PDF'ye eklenen metin katmanı görünmez kalır ve görseldeki yazıyla hizalanır.
+- **Birleştirme tuvali** desteleri satırlara diziyor. **Çıktı sırası** panelinde dosya adına göre arayabilir, desteleri taşıyabilir ve çıktıdaki sayfa aralıklarını görebilirsiniz. Birleştirmeye eklenemeyen dosyalar listelenir ve okunabilenlerle devam edebilirsiniz.
+- **Metin seçimi ve kalıcı karartma** daha hassas. Seçim kısa sembollere daha iyi hizalanır ve **Seçili metni karart** seçimdeki sayıları da kapsar. Karartılan alanın dışındaki bağlantılar tıklanabilir kalır.
+- Bazı PDF'lerde eksik görünen renk geçişli arka planlar düzeltildi.
+- Yerel **Hata günlüğü** artık **Ayarlar → Genel** bölümünden açılabiliyor.
+
 ### 1.2.0 — 2026-11-24
 
 - **Notlarım** (alıntı eklemek Pro'da): seçili metne ya da bir vurguya sağ tıklayıp *Notlarıma kaydet*. Alıntılar dosya ve
@@ -67,6 +75,14 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.2.1 — 2026-12-01
+
+- **Images to PDF** can make text in images selectable, copyable and searchable. This requires a text recognition language installed in Windows. When Pro makes a scanned PDF searchable, the text layer stays invisible and aligns with the text in the image.
+- The **merge board** arranges decks in rows. Use the **Output order** panel to search by file name, move decks and check the output page ranges. Files that could not be added are listed so you can continue with the readable ones.
+- **Text selection and permanent redaction** are more precise. Selection aligns more closely with small symbols, and **Redact selected text** covers numbers within the selection. Links outside redacted areas remain clickable.
+- Fixed missing gradient backgrounds in some PDFs.
+- Open the local **Error log** from **Settings → General**.
 
 ### 1.2.0 — 2026-11-24
 
