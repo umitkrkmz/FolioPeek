@@ -32,7 +32,7 @@ ya da abonelik ödemeniz gerekmez.
 
 ### Ücretsiz, sınırsız
 
-- **Hızlı okuma:** sekmeler, içindekiler, Ctrl + F ile arama; Özgün, Koyu ve Sepya okuma modları
+- **Hızlı okuma** için sekmeler, içindekiler, Özgün, Koyu ve Sepya okuma modları. Ctrl + F ile bir belgede veya açık olan tüm PDF'lerde arayın.
 - **Not alma:** vurgulama, serbest çizim ve metin notu; renkler sayfanın üstündeki kapsülde, bir tık uzakta
 - **Doldur ve imzala:** formları doldurun; imzanızı çizin, yazın ya da bir fotoğraftan ekleyin
 - **Birleştirme tuvali** ile PDF destelerini satırlara dizin, sayfaları desteler arasında sürükleyin ve **Çıktı sırası** panelinden dosyaları bulup taşıyın. Klasik listeyle de birleştirebilirsiniz.
@@ -84,7 +84,7 @@ no subscription.
 
 ### Free, without limits
 
-- **Fast reading:** tabs, bookmarks, Ctrl + F search; Original, Dark and Sepia reading modes
+- **Fast reading** with tabs, bookmarks and Original, Dark and Sepia reading modes. Press Ctrl + F to search one document or all open PDFs.
 - **Notes:** highlights, freehand ink and text notes; colours one click away in the pill above the page
 - **Fill and sign:** fill in forms; draw your signature, type it or add it from a photo
 - Arrange PDF decks in rows on the **merge board**, drag pages between decks, and use the **Output order** panel to find and move files. You can also merge with the classic list.

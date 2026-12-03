@@ -48,12 +48,17 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 
 - **Okuma modları:** **Özgün**, **Koyu** ve **Sepya**; durum çubuğundan ya da *Görünüm → Okuma modu* menüsünden. Mod
   yalnızca ekranda değişir, dosyaya yazılmaz. Varsayılan modu *Ayarlar → Okuma → Varsayılan okuma teması*'ndan seçebilirsiniz.
-- **Arama:** Ctrl + F; sonraki / önceki eşleşme F3 / Shift + F3; Esc kapatır.
+- **Arama** için Ctrl + F'ye basın veya büyütece tıklayın. Varsayılan kapsam **Bu belge**. **Açık olan tüm belgeler**
+  seçeneği sonuçları dosya adı ve sayfa numarasıyla gösterir. Sonucu seçerek ilgili sekmeye ve sayfaya gidin.
+  F3 sonraki, Shift + F3 önceki eşleşmeye gider. Esc aramayı kapatır.
 - **Yakınlaştırma:** Ctrl + fare tekerleği ya da Ctrl + + / Ctrl + -; Ctrl + 0 gerçek boyut (%100);
   *Görünüm → Sayfa genişliğine sığdır*.
 - **Gezinme:** Ctrl + G ile sayfaya gidin; F4 kenar çubuğunu (küçük resimler ve içindekiler) açıp kapatır.
   Sayfada orta tık otomatik kaydırmayı başlatır.
 - **Metin kopyalamak:** metni seçip Ctrl + C; *Düzen → Bu sayfadaki tüm metni seç* (Ctrl + A).
+- **PDF bağlantıları.** Onay penceresinde web bağlantısının alan adı ve kopyalanabilir tam adresi görünür. Basit bir
+  e-posta bağlantısı alıcıyı gösterir. **Tarayıcıda aç** veya **E-posta uygulamasını aç** ile devam edin. Onay ayarını
+  *Ayarlar → Okuma → Web bağlantılarını açmadan önce sor* bölümünde bulabilirsiniz.
 - **Web'de aramak:** metni seçip sağ tıklayın → *Bing ile ara: "…"*. Arama varsayılan tarayıcınızda açılır; arama motorunu
   *Ayarlar → Okuma → Web'de arama*'dan seçin (Bing, Google, DuckDuckGo). Seçimin en fazla ilk 200 karakteri aranır.
 
@@ -297,11 +302,16 @@ problem happens only with one file, write to me first and we will find a safe wa
 
 - **Reading modes:** **Original**, **Dark** and **Sepia**, from the status bar or *View → Reading mode*. The mode
   changes only the screen, never the file. Choose the default in *Settings → Reading → Default reading theme*.
-- **Search:** Ctrl + F; next / previous match F3 / Shift + F3; Esc closes it.
+- Press Ctrl + F or click the magnifier to **search**. **This document** is the default scope. Choose **All open documents**
+  to see results with file names and page numbers. Select a result to jump to its tab and page. F3 goes to the next match,
+  Shift + F3 goes to the previous match, and Esc closes Find.
 - **Zoom:** Ctrl + mouse wheel or Ctrl + + / Ctrl + -; Ctrl + 0 actual size (100%); *View → Fit page width*.
 - **Moving around:** Ctrl + G goes to a page; F4 shows or hides the sidebar (thumbnails and bookmarks). Middle click
   on a page starts autoscroll.
 - **Copying text:** select it and press Ctrl + C; *Edit → Select all text on this page* (Ctrl + A).
+- **Links in PDFs.** The confirmation dialog shows the domain and full copyable address for web links. A simple email
+  link shows the recipient. Choose **Open in browser** or **Open email app** to continue. Find the confirmation setting
+  under *Settings → Reading → Ask before opening web links*.
 - **Searching the web:** select text, right-click → *Search Bing for "…"*. The search opens in your default browser; choose
   the engine in *Settings → Reading → Web search* (Bing, Google, DuckDuckGo). At most the first 200 characters are searched.
 

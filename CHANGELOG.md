@@ -9,6 +9,15 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.3.0 — 2026-12-03
+
+- **Açık PDF'lerde arama.** Ctrl + F veya büyüteçle aramayı açın. **Bu belge** ve **Açık olan tüm belgeler** seçenekleri
+  arasında geçin. Sonuçta dosya adı, sayfa numarası ve kısa bir metin parçası görünür. Sonucu seçince ilgili sekmeye ve
+  sayfaya gidilir.
+- **Bağlantı onay penceresi.** Web bağlantılarında hedef alan adı kalın, tam adres kopyalanabilir olarak gösterilir.
+  E-posta bağlantılarında varsayılan e-posta uygulamasında yeni bir ileti açılacağı belirtilir. Pencere açık ve koyu
+  temaya uyar, varsayılan seçim **Vazgeç** olur.
+
 ### 1.2.1 — 2026-12-01
 
 - **Görsellerden PDF** ile görseldeki yazıyı seçilebilir, kopyalanabilir ve aranabilir hale getirebilirsiniz. Bunun için Windows'ta yüklü bir yazı tanıma dili gerekir. Pro'da taranmış PDF'ye eklenen metin katmanı görünmez kalır ve görseldeki yazıyla hizalanır.
@@ -75,6 +84,15 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.3.0 — 2026-12-03
+
+- **Search across open PDFs.** Press Ctrl + F or click the magnifier to open Find. Switch between **This document** and
+  **All open documents**. Each result shows the file name, page number and a short excerpt. Select a result to jump to
+  its tab and page.
+- **Link confirmation dialog.** Web links show the destination domain in bold above the full, copyable address. Email
+  prompts explain that a new message will open in the default email app. The dialog follows the light or dark theme and
+  defaults to **Cancel**.
 
 ### 1.2.1 — 2026-12-01
 
