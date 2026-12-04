@@ -32,8 +32,9 @@ ya da abonelik ödemeniz gerekmez.
 
 ### Ücretsiz, sınırsız
 
-- **Hızlı okuma** için sekmeler, içindekiler, Özgün, Koyu ve Sepya okuma modları. Ctrl + F ile bir belgede veya açık olan tüm PDF'lerde arayın.
-- **Not alma:** vurgulama, serbest çizim ve metin notu; renkler sayfanın üstündeki kapsülde, bir tık uzakta
+- **Hızlı okuma** için sekmeler, içindekiler, Özgün, Koyu ve Sepya okuma modları. Ctrl + F ile bir belgede veya açık olan tüm PDF'lerde arayın ve eşleşen metne gidin.
+- **Yan yana okuma** ile çift sayfa görünümünü açın, kapağı tek gösterin ve isterseniz bir sıraya sığan sayfa sayısını yakınlaştırmaya göre ayarlayın.
+- **Not alma** için vurgulama, metin notu ve ayarlanabilir kalem. Rengi, kalınlığı ve ucu seçin. Çizginin tamamını veya bir bölümünü silin.
 - **Doldur ve imzala:** formları doldurun; imzanızı çizin, yazın ya da bir fotoğraftan ekleyin
 - **Birleştirme tuvali** ile PDF destelerini satırlara dizin, sayfaları desteler arasında sürükleyin ve **Çıktı sırası** panelinden dosyaları bulup taşıyın. Klasik listeyle de birleştirebilirsiniz.
 - **Sayfa düzenleme:** döndürün, sıralayın, silin, ayırın, başka PDF'lerden sayfa ekleyin
@@ -84,8 +85,9 @@ no subscription.
 
 ### Free, without limits
 
-- **Fast reading** with tabs, bookmarks and Original, Dark and Sepia reading modes. Press Ctrl + F to search one document or all open PDFs.
-- **Notes:** highlights, freehand ink and text notes; colours one click away in the pill above the page
+- **Fast reading** with tabs, bookmarks and Original, Dark and Sepia reading modes. Press Ctrl + F to search one document or all open PDFs and jump to the matching text.
+- **Side-by-side reading** with an optional standalone cover and a page layout that can adjust the number of pages per row as you zoom.
+- **Notes** with highlights, text notes and an adjustable pen. Choose its colour, thickness and tip, then erase all or part of a stroke.
 - **Fill and sign:** fill in forms; draw your signature, type it or add it from a photo
 - Arrange PDF decks in rows on the **merge board**, drag pages between decks, and use the **Output order** panel to find and move files. You can also merge with the classic list.
 - **Page editing:** rotate, reorder, delete, extract, insert pages from other PDFs

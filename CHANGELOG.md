@@ -9,6 +9,18 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.4.0 — 2026-12-04
+
+- **Kalem ve silgi.** Kalem rengini, kalınlığını ve ucunu seçin. Silgi, FolioPeek çizgisinin tamamını veya ayarladığınız
+  boyuttaki alanı siler. PDF'yi kaydedip yeniden açtığınızda da çizimleri düzenleyebilirsiniz. Geri alınmış bir işlem
+  varsa çizim çubuğunda **Yinele** görünür.
+- **Arama ve sonuçlara gitme.** Tek PDF açıkken sade arama kutusu, iki veya daha fazla PDF açıkken kapsam seçici görünür.
+  Ok tuşlarıyla veya sonuç listesine tıklayarak eşleşen metne gidin. Tüm belgelerde ararken tek PDF kalırsa arama metni
+  korunur ve arama kalan belgede devam eder.
+- **Yan yana okuma.** *Görünüm → Sayfa düzeni* menüsünde iki sayfayı yan yana açabilir ve kapağı tek gösterebilirsiniz.
+  Otomatik düzen, sıraya sığan sayfa sayısını yakınlaştırmaya ve pencere genişliğine göre değiştirir. Okuduğunuz sayfa
+  görünürde kalır.
+
 ### 1.3.0 — 2026-12-03
 
 - **Açık PDF'lerde arama.** Ctrl + F veya büyüteçle aramayı açın. **Bu belge** ve **Açık olan tüm belgeler** seçenekleri
@@ -84,6 +96,17 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.4.0 — 2026-12-04
+
+- **Pen and eraser.** Choose a pen colour, thickness and tip. Erase a whole FolioPeek stroke or the part covered by
+  the area eraser, whose size you can adjust. Ink remains editable after saving and reopening the PDF. **Redo** appears
+  in the drawing toolbar when an edit can be reapplied.
+- **Find and match navigation.** Find stays compact with one PDF and shows a scope selector with two or more. Use the
+  arrows or select a result to jump to the matching text. If only one PDF remains during an all-document search,
+  the query carries over to that document.
+- **Side-by-side reading.** Under *View → Page layout*, show facing pages and optionally keep the cover on its own.
+  The automatic layout adjusts pages per row to the zoom and window width while keeping the page you are reading in view.
 
 ### 1.3.0 — 2026-12-03
 

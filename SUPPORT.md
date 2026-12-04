@@ -48,9 +48,14 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 
 - **Okuma modları:** **Özgün**, **Koyu** ve **Sepya**; durum çubuğundan ya da *Görünüm → Okuma modu* menüsünden. Mod
   yalnızca ekranda değişir, dosyaya yazılmaz. Varsayılan modu *Ayarlar → Okuma → Varsayılan okuma teması*'ndan seçebilirsiniz.
-- **Arama** için Ctrl + F'ye basın veya büyütece tıklayın. Varsayılan kapsam **Bu belge**. **Açık olan tüm belgeler**
-  seçeneği sonuçları dosya adı ve sayfa numarasıyla gösterir. Sonucu seçerek ilgili sekmeye ve sayfaya gidin.
-  F3 sonraki, Shift + F3 önceki eşleşmeye gider. Esc aramayı kapatır.
+- **Sayfa düzeni** için *Görünüm → Sayfa düzeni → İki sayfa yan yana* seçeneğini açın. **Kapağı tek göster** ilk sayfayı
+  ayrı tutar. **Sayfa sayısını otomatik ayarla** ile yakınlaştırma ve pencere genişliğine göre bir sıraya sığan sayfa
+  sayısı değişir. Düzen değişirken okuduğunuz sayfa görünürde kalır.
+- **Arama** için Ctrl + F'ye basın veya büyütece tıklayın. İki veya daha fazla PDF açıkken **Bu belge** ve
+  **Açık olan tüm belgeler** seçenekleri görünür. Varsayılan **Bu belge** kapsamıdır. Tüm belgelerde ararken sonuçlar
+  dosya adı ve sayfa numarasıyla gösterilir. Tek PDF kalırsa arama metni korunur.
+- **Eşleşmeye gitmek** için arama kutusundaki okları kullanın veya sonuç listesinden bir öğe seçin. Arama alanında
+  Aşağı / Yukarı okları da çalışır. F3 sonraki, Shift + F3 önceki eşleşmeye gider. Esc aramayı kapatır.
 - **Yakınlaştırma:** Ctrl + fare tekerleği ya da Ctrl + + / Ctrl + -; Ctrl + 0 gerçek boyut (%100);
   *Görünüm → Sayfa genişliğine sığdır*.
 - **Gezinme:** Ctrl + G ile sayfaya gidin; F4 kenar çubuğunu (küçük resimler ve içindekiler) açıp kapatır.
@@ -64,10 +69,16 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 
 ### Notlar
 
-- Araç çubuğunda ve *Araçlar* menüsünde: **Vurgula**, **Serbest çizim**, **Metin notu** ve **Bölgeyi panoya kopyala**
-  (seçtiğiniz alanı resim olarak panoya alır).
-- Renkler sayfanın üstünde beliren kapsülde; her adım Ctrl + Z ile geri alınır, Ctrl + Y ile yinelenir.
-- Notlar gerçek PDF notu olarak kaydedilir; Edge, Acrobat gibi başka uygulamalarda da görünür.
+- Araç çubuğunda ve *Araçlar* menüsünde **Vurgula**, **Serbest çizim**, **Silgi**, **Metin notu** ve **Bölgeyi panoya
+  kopyala** bulunur. Son araç seçtiğiniz alanı resim olarak panoya alır.
+- **Serbest çizim** aracını seçip sayfanın üstündeki çubuktan bir renk seçin. **Kalınlık ve uç** menüsünde kaydırıcıyla
+  kalınlığı ayarlayın ve yuvarlak ya da düz ucu seçin.
+- Kalem ile metin notu arasındaki **Silgi** aracını açın. **Çizginin tamamı** dokunduğunuz çizgiyi kaldırır. **Alan**
+  modunda boyutu ayarlayıp çizginin silmek istediğiniz kısmından geçin. FolioPeek'te kaydedip yeniden açtığınız çizgileri
+  de silebilirsiniz.
+- Bir silme hareketi Ctrl + Z ile tek adımda geri alınır. Geri alınmış bir işlem varken çizim çubuğunda **Yinele** görünür.
+  Ctrl + Y de aynı işlemi yapar. PDF'yi kaydettiğinizde düzenleme geçmişi sıfırlanır.
+- Notlar PDF açıklaması olarak kaydedilir ve Edge veya Acrobat gibi okuyucularda da görünür.
 - *Görünüm → Tüm notları gizle* notları geçici olarak gizler. Not rengi ve yazar adı *Ayarlar → Notlar*'dadır.
 - Bir **vurguya sağ tıklayınca** küçük bir menü açılır: *Vurguyu sil* ya da *Notlarıma kaydet*. Serbest çizim ve metin notu
   sağ tıkla hemen silinir (Ctrl + Z geri getirir).
@@ -302,9 +313,14 @@ problem happens only with one file, write to me first and we will find a safe wa
 
 - **Reading modes:** **Original**, **Dark** and **Sepia**, from the status bar or *View → Reading mode*. The mode
   changes only the screen, never the file. Choose the default in *Settings → Reading → Default reading theme*.
-- Press Ctrl + F or click the magnifier to **search**. **This document** is the default scope. Choose **All open documents**
-  to see results with file names and page numbers. Select a result to jump to its tab and page. F3 goes to the next match,
-  Shift + F3 goes to the previous match, and Esc closes Find.
+- To read facing pages, choose *View → Page layout → Two pages side by side*. **Show cover page alone** gives the
+  first page its own row. **Adjust pages per row automatically** changes how many pages fit based on zoom and window
+  width while keeping the page you are reading in view.
+- Press Ctrl + F or click the magnifier to **search**. With two or more PDFs open, choose **This document** or
+  **All open documents**. **This document** is the default. Results from an all-document search show file names and page
+  numbers. If only one PDF remains, the query carries over to that document.
+- To **jump to matching text**, use the arrows in Find or select a result. The Down and Up arrow keys also work while
+  the find field has focus. F3 goes to the next match, Shift + F3 goes to the previous match, and Esc closes Find.
 - **Zoom:** Ctrl + mouse wheel or Ctrl + + / Ctrl + -; Ctrl + 0 actual size (100%); *View → Fit page width*.
 - **Moving around:** Ctrl + G goes to a page; F4 shows or hides the sidebar (thumbnails and bookmarks). Middle click
   on a page starts autoscroll.
@@ -317,10 +333,16 @@ problem happens only with one file, write to me first and we will find a safe wa
 
 ### Notes
 
-- In the toolbar and the *Tools* menu: **Highlight**, **Freehand ink**, **Text note** and **Copy region to clipboard**
-  (copies the area you choose as a picture).
-- Colours are in the pill that appears above the page; every step can be undone with Ctrl + Z and redone with Ctrl + Y.
-- Notes are saved as real PDF annotations, so they also show in other apps such as Edge or Acrobat.
+- The toolbar and *Tools* menu offer **Highlight**, **Freehand ink**, **Eraser**, **Text note** and **Copy region to
+  clipboard**. The last tool copies the selected area as an image.
+- Select **Freehand ink** and pick a colour in the toolbar above the page. Open **Thickness and tip** to adjust the
+  thickness with the slider and choose a round or flat tip.
+- Choose **Eraser** between the pen and text note tools. **Whole stroke** removes a stroke you touch. In **Area**
+  mode, set the eraser size and drag over the part you want to remove. You can erase FolioPeek ink after saving and
+  reopening the PDF.
+- Ctrl + Z undoes one erase gesture at a time. **Redo** appears in the drawing toolbar when an edit can be reapplied,
+  and Ctrl + Y does the same. Saving the PDF clears the edit history.
+- Notes are saved as PDF annotations and also appear in readers such as Edge or Acrobat.
 - *View → Hide all notes* hides them for a while. Note colours and the author name are in *Settings → Notes*.
 - **Right-clicking a highlight** opens a small menu: *Delete highlight* or *Save to my notes*. Freehand ink and text notes
   are deleted at once with a right-click (Ctrl + Z brings them back).
