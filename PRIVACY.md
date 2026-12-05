@@ -25,6 +25,9 @@ Son güncelleme / Last updated: 2026-12-04
 * **Belge özellikleri:** Başlık, yazar gibi bilgiler belgenin kendisinden okunur. Pro ile düzenlediğiniz ya da temizlediğiniz bilgiler yalnızca sizin kaydettiğiniz yeni dosyaya yazılır.
 * **Pano:** "Kopyala" dediğinizde seçili metin ya da alan yalnızca Windows panosuna yazılır.
 * **Yazı tanıma** bilgisayarınızda, Windows'ta yüklü dil paketleriyle çalışır. Görsellerden PDF oluştururken yazı tanımayı açtığınızda veya taranmış bir PDF'yi aranabilir yaptığınızda, tanınan yazı seçtiğiniz çıktı dosyasına görünmez bir metin katmanı olarak eklenir. Yüklü dilleri FolioPeek ayarlarından kontrol edebilir ve eksik dilleri Windows ayarlarından ekleyebilirsiniz.
+* **Seçili alanda tanınan metin** uygulamadaki sonuç penceresinde gösterilir. Metni Windows panosuna kopyalayabilir veya bu bilgisayardaki Notlarım'a kaydedebilirsiniz.
+* **Sesli okuma** sayfa metnini veya seçtiğiniz metni Windows'ta yüklü seslerle bu bilgisayarda işler. Metin ve üretilen ses oynatma için bellekte tutulur.
+* **PDF sıkıştırma** sonucu boyut karşılaştırması için bellekte hazırlanır. **Kopyayı kaydet…** ile sonuç yalnızca seçtiğiniz konuma yeni bir dosya olarak yazılır.
 * **PDF içinde arama.** Ctrl + F araması seçtiğiniz açık PDF'lerde bu bilgisayarda çalışır. Arama metni ve sonuçlar uygulamadaki arama oturumunda bellekte tutulur.
 * **Web'de ara:** Seçili metne sağ tıklayıp *Bing / Google / DuckDuckGo ile ara*'yı seçtiğinizde, seçili metnin başı (en fazla 200 karakter) arama adresine yazılıp varsayılan tarayıcınızda açılır. Aramayı tarayıcınız ve seçtiğiniz arama motoru yapar, yalnızca siz tıkladığınızda; FolioPeek'in kendisi yine internete bağlanmaz.
 * **Notlarım:** "Notlarıma kaydet" ile kaydettiğiniz alıntılar, dosya yolu, sayfa numarası ve yorumlarınız yalnızca bu bilgisayarda tutulur. Dışa aktardığınızda yalnızca sizin seçtiğiniz dosyaya yazılır.
@@ -33,7 +36,7 @@ Son güncelleme / Last updated: 2026-12-04
 
 Hepsi `%LOCALAPPDATA%\FolioPeek` klasöründe, yalnızca bu bilgisayardadır:
 
-* **settings.json — ayarlar.** Dil, tema ve vurgu rengi, okuma modu, yakınlaştırma, not renkleri ve not yazarı adı, arama motoru tercihi, kalem rengi, kalınlığı ve ucu ile silgi modu ve boyutu bu dosyada tutulur. Son açılan belgelerin yolları, açılma zamanları ve uygulama kapanırken açık olan sekmelerin dosya yolları da burada saklanır. Sekmeleri yeniden açmayı ve kaldığınız sayfanın hatırlanmasını Ayarlar'dan yönetebilirsiniz. Mağaza değerlendirmesinin bir kez sorulabilmesi için başarılı işlem sayısını ve sorulup sorulmadığını tutan bir sayaç vardır.
+* **settings.json — ayarlar.** Dil, tema ve vurgu rengi, okuma modu, yakınlaştırma, not renkleri ve not yazarı adı, arama motoru tercihi, kalem rengi, kalınlığı ve ucu ile silgi modu ve boyutu bu dosyada tutulur. Sesli okuma için seçtiğiniz Windows sesi, okuma hızı ve ses yüksekliği de burada saklanır. Son açılan belgelerin yolları, açılma zamanları ve uygulama kapanırken açık olan sekmelerin dosya yolları da burada saklanır. Sekmeleri yeniden açmayı ve kaldığınız sayfanın hatırlanmasını Ayarlar'dan yönetebilirsiniz. Mağaza değerlendirmesinin bir kez sorulabilmesi için başarılı işlem sayısını ve sorulup sorulmadığını tutan bir sayaç vardır.
 * **license.dat — Pro lisans önbelleği:** Pro eklentisini satın aldıysanız, uygulamanın çevrimdışı da Pro olarak açılabilmesi için lisans durumu Windows Veri Koruma API'si (DPAPI) ile şifrelenerek saklanır.
 * **notebook.json — Notlarım:** kaydettiğiniz alıntılar, yorumlarınız, alıntının geldiği dosyanın yolu ve sayfası. Notlarım penceresinden tek tek silebilirsiniz.
 * **error.log — hata günlüğü** beklenmeyen hataların teknik ayrıntılarını tutar ve belge içeriğini kaydetmez. Günlüğü *Ayarlar → Genel* bölümünden açabilirsiniz.
@@ -81,6 +84,9 @@ Bu politika, yeni bir yetki ya da veri işleme eklendiğinde güncellenir ve en 
 * **Document properties:** Information such as title and author is read from the document itself. Values you edit or clear with Pro are written only to the new file you save.
 * **Clipboard:** When you copy, the selected text or area goes only to the Windows clipboard.
 * **Text recognition** runs on your PC using the language packs installed in Windows. When you enable text recognition for image-to-PDF conversion or make a scanned PDF searchable, recognized text is added as an invisible text layer in the output file you choose. Check installed languages in FolioPeek and add missing languages in Windows Settings.
+* **Text recognition in a selected area** displays the result in the app. You can copy the text to the Windows clipboard or save it to My notes on this PC.
+* **Read aloud** processes page text or selected text on this PC with installed Windows voices. The text and generated speech are held in memory for playback.
+* **PDF compression** prepares the result in memory to compare file sizes. When you choose **Save a copy…**, the app writes a new file to the location you select.
 * **Find in PDFs.** Ctrl + F searches the selected open PDFs on your PC. Queries and results are kept in memory for the search session.
 * **Search the web:** When you right-click selected text and choose *Search Bing / Google / DuckDuckGo for…*, the start of the selection (at most 200 characters) is put into the search address and opened in your default browser. Your browser and the search engine you chose do the search, only when you click; FolioPeek itself still never goes online.
 * **My notes:** Quotes you save with "Save to my notes", with the file path, page number and your comments, are kept only on this PC. When you export them, they are written only to the file you choose.
@@ -89,7 +95,7 @@ Bu politika, yeni bir yetki ya da veri işleme eklendiğinde güncellenir ve en 
 
 All of it lives in `%LOCALAPPDATA%\FolioPeek`, on this PC only:
 
-* **settings.json — settings.** This file stores language, theme and accent colour, reading mode, zoom, note colours and author name, search engine preference, pen colour, thickness and tip, and eraser mode and size. It also stores the paths and opening times of recent documents and the paths of the tabs open when you close the app. Settings lets you choose whether to reopen those tabs and whether to remember the last page you read. A small counter records finished jobs and whether you have already been asked to rate the app.
+* **settings.json — settings.** This file stores language, theme and accent colour, reading mode, zoom, note colours and author name, search engine preference, pen colour, thickness and tip, and eraser mode and size. It also stores the Windows voice, reading speed and volume you choose for read aloud. Recent document paths and opening times are saved here, along with the paths of the tabs open when you close the app. Settings lets you choose whether to reopen those tabs and whether to remember the last page you read. A small counter records finished jobs and whether you have already been asked to rate the app.
 * **license.dat — Pro license cache:** If you bought the Pro add-on, its status is encrypted with the Windows Data Protection API (DPAPI) so the app can open as Pro offline too.
 * **notebook.json — My notes:** the quotes you saved, your comments, and the path and page of the file each quote came from. You can delete them one by one in the My notes window.
 * **error.log — error log** stores technical details about unexpected errors. You can open the log under *Settings → General*. Document content is excluded from the log.

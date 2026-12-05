@@ -61,6 +61,9 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 - **Gezinme:** Ctrl + G ile sayfaya gidin; F4 kenar çubuğunu (küçük resimler ve içindekiler) açıp kapatır.
   Sayfada orta tık otomatik kaydırmayı başlatır.
 - **Metin kopyalamak:** metni seçip Ctrl + C; *Düzen → Bu sayfadaki tüm metni seç* (Ctrl + A).
+- **Sesli okuma** için *Sayfa → Bu sayfayı sesli oku* seçeneğini açın veya sağ tık menüsünden **Seçili metni sesli oku** komutunu kullanın.
+  Okunan kelime sayfada vurgulanır. Okuma çubuğundan duraklatabilir, sürdürebilir, durdurabilir ve hızı ya da ses yüksekliğini
+  ayarlayabilirsiniz. *Ayarlar → Okuma → Sesli okuma* bölümünde Windows'ta yüklü sesleri seçip deneyebilirsiniz.
 - **PDF bağlantıları.** Onay penceresinde web bağlantısının alan adı ve kopyalanabilir tam adresi görünür. Basit bir
   e-posta bağlantısı alıcıyı gösterir. **Tarayıcıda aç** veya **E-posta uygulamasını aç** ile devam edin. Onay ayarını
   *Ayarlar → Okuma → Web bağlantılarını açmadan önce sor* bölümünde bulabilirsiniz.
@@ -176,9 +179,12 @@ Pro, iş belgeleriyle uğraşanlar için **tek seferlik** bir satın almadır; a
     seçip sağ tıkladığınızda **Seçili metni karart** seçeneğini de kullanabilirsiniz. **Karartmayı uygula…** işaretli içeriği
     kaldırır, sonucu yeni bir PDF'ye kaydeder ve denetler. İşaretli sayfalar görüntüye dönüşür. Alanın dışındaki metin
     aranabilir, bağlantılar tıklanabilir kalır.
-  - **Yazı tanıma** Windows'un yerel yazı tanıma dillerini kullanır. *Bu sayfanın yazısını kopyala* ile metni alın.
-    *Taranmış PDF'i aranabilir yap…* ile görünümü koruyarak görünmez ve seçilebilir bir metin katmanı ekleyin. Yüklü dilleri
-    *Ayarlar → Yazı tanıma* bölümünde görebilirsiniz.
+  - **Yazı tanıma** Windows'un yüklü yazı tanıma dillerini kullanır. *Bu sayfanın yazısını kopyala* ile sayfa metnini alın.
+    *Seçili alanda yazı tanı* ile sayfada bir kutu çizin. Sonuç penceresinden metni panoya kopyalayabilir veya Notlarım'a kaydedebilirsiniz.
+    *Taranmış PDF'i aranabilir yap…* görünmez ve seçilebilir bir metin katmanı ekler. Yüklü dilleri *Ayarlar → Yazı tanıma* bölümünde görebilirsiniz.
+  - **PDF'yi sıkıştır…** penceresinde **Kaliteyi koru**, **Dengeli** veya **En küçük dosya** ayarını seçip **Sıkıştır** düğmesine basın.
+    **Kaliteyi koru** görsellerin çözünürlüğünü korur. Diğer iki ayar büyük görselleri küçültebilir. Dosya boyutu azalırsa
+    **Kopyayı kaydet…** görünür. Dijital imzalı bir PDF, imzasını korumak için sıkıştırılmaz.
   - **Parola ve gizlilik:** belgeyi parolayla koruyun (AES-128), parolayı kaldırın ya da başlık, yazar gibi gizli
     bilgileri silin. Hepsi yeni bir kopya kaydeder; açık belge değişmez.
   - **Filigran ve sayfa numarası:** filigran, sayfa numarası, üst ve alt bilgi; önizlemeli.
@@ -215,6 +221,13 @@ izin parolası gerekir.
 
 Windows'un yazı tanıması için belgenin dilini *Windows Ayarları → Saat ve dil → Dil ve bölge* bölümünden yazı tanıma
 özelliğiyle birlikte ekleyin. Kurulumu FolioPeek'te *Ayarlar → Yazı tanıma* bölümünden kontrol edebilirsiniz.
+</details>
+
+<details>
+<summary><b>Sesli okuma başlamıyor</b></summary>
+
+*Ayarlar → Okuma → Sesli okuma* bölümünde **Sesi dene** düğmesine basın. İstediğiniz ses yüklü değilse **Windows ses ayarlarını aç**
+düğmesinden ekleyin. Taranmış sayfada seçilebilir metin yoksa önce yazı tanıma kullanın.
 </details>
 
 <details>
@@ -325,6 +338,9 @@ problem happens only with one file, write to me first and we will find a safe wa
 - **Moving around:** Ctrl + G goes to a page; F4 shows or hides the sidebar (thumbnails and bookmarks). Middle click
   on a page starts autoscroll.
 - **Copying text:** select it and press Ctrl + C; *Edit → Select all text on this page* (Ctrl + A).
+- **Read aloud:** choose *Page → Read this page aloud*, or right-click a selection and choose **Read selected text aloud**.
+  The current word is highlighted on the page. Use the playback bar to pause, resume, stop or adjust speed and volume.
+  Choose and preview installed Windows voices under *Settings → Reading → Read aloud*.
 - **Links in PDFs.** The confirmation dialog shows the domain and full copyable address for web links. A simple email
   link shows the recipient. Choose **Open in browser** or **Open email app** to continue. Find the confirmation setting
   under *Settings → Reading → Ask before opening web links*.
@@ -439,9 +455,12 @@ Pro is a **one-time** purchase for people who work with business documents; ther
   - Use **Redact** to drag over the areas to hide, or select text and choose **Redact selected text** from the context menu.
     Right-click a mark to remove it. **Apply redaction…** removes the marked content, saves the result to a new PDF and
     verifies it. Marked pages become images. Text outside the marked areas stays searchable and links remain clickable.
-  - **Text recognition** uses installed Windows recognition languages. Use *Copy this page's text* to extract text,
-    or *Make a scanned PDF searchable…* to add an invisible, selectable text layer while keeping the page appearance.
-    See installed languages under *Settings → Text recognition*.
+  - **Text recognition** uses installed Windows recognition languages. Use *Copy this page's text* to extract the page text.
+    With *Recognise text in an area*, draw a box on the page and choose **Copy text** or **Save to my notes**.
+    *Make a scanned PDF searchable…* adds an invisible, selectable text layer. See installed languages under *Settings → Text recognition*.
+  - **Compress PDF…** offers **Preserve quality**, **Balanced** and **Smallest file**. Select a preset and click **Compress**.
+    **Preserve quality** keeps image resolution. The other presets can shrink large images. **Save a copy…** appears when
+    compression reduces the file size. Digitally signed PDFs are skipped to preserve their signatures.
   - **Password & privacy:** protect the document with a password (AES-128), remove a password, or delete hidden details
     such as title and author. Each saves a new copy; the open document does not change.
   - **Watermark & page numbers:** watermarks, page numbers, headers and footers, with a preview.
@@ -478,6 +497,13 @@ document's permissions password.
 
 Install the document's language with text recognition under *Windows Settings → Time & language → Language & region*.
 Check which languages are installed under *Settings → Text recognition* in FolioPeek.
+</details>
+
+<details>
+<summary><b>Read aloud does not start</b></summary>
+
+Use **Preview voice** under *Settings → Reading → Read aloud*. To add a missing voice, choose **Open Windows speech settings**.
+If a scanned page has no selectable text, use text recognition first.
 </details>
 
 <details>

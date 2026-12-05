@@ -9,6 +9,15 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.5.0
+
+- **Sesli okuma (ücretsiz).** Geçerli sayfayı veya seçili metni Windows'un yüklü sesleriyle çevrimdışı dinleyin.
+  Okunan kelimeyi ekranda takip edin, oynatmayı duraklatın ve hızı veya ses yüksekliğini ayarlayın.
+- **Seçili alanda yazı tanıma (Pro).** PDF sayfasında bir alanı işaretleyin. Tanınan metni panoya kopyalayın veya
+  **Notlarım**'a kaydedin.
+- **PDF sıkıştırma (Pro).** **Kaliteyi koru**, **Dengeli** veya **En küçük dosya** ayarını seçin. Boyutları karşılaştırın
+  ve dosya küçüldüyse sonucu ayrı bir kopya olarak kaydedin.
+
 ### 1.4.0 — 2026-12-04
 
 - **Kalem ve silgi.** Kalem rengini, kalınlığını ve ucunu seçin. Silgi, FolioPeek çizgisinin tamamını veya ayarladığınız
@@ -96,6 +105,14 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.5.0
+
+- **Read aloud (free).** Listen to the current page or selected text offline with installed Windows voices.
+  Follow the highlighted word, pause playback and adjust speed or volume.
+- **Text recognition in a selected area (Pro).** Draw a box on a PDF page. Copy the recognized text or save it to **My notes**.
+- **PDF compression (Pro).** Choose **Preserve quality**, **Balanced** or **Smallest file**. Compare file sizes and save
+  a separate copy if compression reduces the size.
 
 ### 1.4.0 — 2026-12-04
 

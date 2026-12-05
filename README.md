@@ -34,6 +34,7 @@ ya da abonelik ödemeniz gerekmez.
 
 - **Hızlı okuma** için sekmeler, içindekiler, Özgün, Koyu ve Sepya okuma modları. Ctrl + F ile bir belgede veya açık olan tüm PDF'lerde arayın ve eşleşen metne gidin.
 - **Yan yana okuma** ile çift sayfa görünümünü açın, kapağı tek gösterin ve isterseniz bir sıraya sığan sayfa sayısını yakınlaştırmaya göre ayarlayın.
+- **Sesli okuma** ile geçerli sayfayı veya seçili metni Windows'un yüklü sesleriyle çevrimdışı dinleyin. Okunan kelimeyi ekranda takip edin, hızı ve ses yüksekliğini ayarlayın.
 - **Not alma** için vurgulama, metin notu ve ayarlanabilir kalem. Rengi, kalınlığı ve ucu seçin. Çizginin tamamını veya bir bölümünü silin.
 - **Doldur ve imzala:** formları doldurun; imzanızı çizin, yazın ya da bir fotoğraftan ekleyin
 - **Birleştirme tuvali** ile PDF destelerini satırlara dizin, sayfaları desteler arasında sürükleyin ve **Çıktı sırası** panelinden dosyaları bulup taşıyın. Klasik listeyle de birleştirebilirsiniz.
@@ -46,7 +47,8 @@ ya da abonelik ödemeniz gerekmez.
 ### Pro: iş belgeleri için, tek seferlik (abonelik yok)
 
 - **Kalıcı karartma:** işaretlediğiniz alanların altındaki metin, çizim ve görseller dosyadan gerçekten silinir ve sonuç denetlenir; asıl belgeniz değişmez
-- **Yazı tanıma:** taranmış sayfadan metni kopyalayın, aranabilir PDF kaydedin; Windows'un kendi yazı tanımasıyla, çevrimdışı
+- **Yazı tanıma** ile taranmış bir sayfanın tamamından veya seçtiğiniz alandan çevrimdışı metin kopyalayın. Taranmış PDF'lerin aranabilir kopyalarını kaydedin.
+- **PDF sıkıştırma** için üç ayardan birini seçin, boyut farkını görün ve daha küçük bir kopya kaydedin.
 - **Parola ve gizlilik:** AES ile şifreleme; meta verileri düzenleme ve temizleme
 - **Filigran,** sayfa numarası, üst ve alt bilgi
 - **Notlarım:** belgelerden alıntıları sayfasıyla tek bir not defterinde toplayın, yorum ekleyin, Markdown/TXT olarak dışa aktarın
@@ -87,6 +89,7 @@ no subscription.
 
 - **Fast reading** with tabs, bookmarks and Original, Dark and Sepia reading modes. Press Ctrl + F to search one document or all open PDFs and jump to the matching text.
 - **Side-by-side reading** with an optional standalone cover and a page layout that can adjust the number of pages per row as you zoom.
+- **Read aloud** with installed Windows voices. Listen to the current page or selected text offline, follow the highlighted word and adjust speed and volume.
 - **Notes** with highlights, text notes and an adjustable pen. Choose its colour, thickness and tip, then erase all or part of a stroke.
 - **Fill and sign:** fill in forms; draw your signature, type it or add it from a photo
 - Arrange PDF decks in rows on the **merge board**, drag pages between decks, and use the **Output order** panel to find and move files. You can also merge with the classic list.
@@ -99,7 +102,8 @@ no subscription.
 ### Pro: for business documents, one-time (no subscription)
 
 - **Permanent redaction:** text, drawings and images under the areas you mark are really removed from the file, and the result is checked; your original stays unchanged
-- **Text recognition:** copy text from scanned pages and save searchable PDFs, with the text recognition built into Windows, offline
+- **Text recognition** lets you copy text from an entire scanned page or a selected area offline and save searchable copies of scanned PDFs.
+- **PDF compression** lets you choose from three presets, compare file sizes and save a smaller copy.
 - **Password and privacy:** AES encryption; edit and clear metadata
 - **Watermarks,** page numbers, headers and footers
 - **My notes:** collect quotes from your documents, with their page, in one notebook; add comments, export to Markdown/TXT
