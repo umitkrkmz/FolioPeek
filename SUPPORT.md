@@ -72,19 +72,34 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 
 ### Notlar
 
-- Araç çubuğunda ve *Araçlar* menüsünde **Vurgula**, **Serbest çizim**, **Silgi**, **Metin notu** ve **Bölgeyi panoya
-  kopyala** bulunur. Son araç seçtiğiniz alanı resim olarak panoya alır.
+- Araç çubuğundaki **Not ve yorum** menüsünden PDF yorumu, metin notu veya metin ekleme önerisi ekleyebilirsiniz.
+  **Vurgula**, **Serbest çizim**, **Silgi** ve **Bölgeyi panoya kopyala** araçlarını da kullanabilirsiniz.
 - **Serbest çizim** aracını seçip sayfanın üstündeki çubuktan bir renk seçin. **Kalınlık ve uç** menüsünde kaydırıcıyla
   kalınlığı ayarlayın ve yuvarlak ya da düz ucu seçin.
-- Kalem ile metin notu arasındaki **Silgi** aracını açın. **Çizginin tamamı** dokunduğunuz çizgiyi kaldırır. **Alan**
+- Kalemin yanındaki **Silgi** aracını açın. **Çizginin tamamı** dokunduğunuz çizgiyi kaldırır. **Alan**
   modunda boyutu ayarlayıp çizginin silmek istediğiniz kısmından geçin. FolioPeek'te kaydedip yeniden açtığınız çizgileri
   de silebilirsiniz.
 - Bir silme hareketi Ctrl + Z ile tek adımda geri alınır. Geri alınmış bir işlem varken çizim çubuğunda **Yinele** görünür.
   Ctrl + Y de aynı işlemi yapar. PDF'yi kaydettiğinizde düzenleme geçmişi sıfırlanır.
-- Notlar PDF açıklaması olarak kaydedilir ve Edge veya Acrobat gibi okuyucularda da görünür.
+- Notlar PDF açıklaması olarak kaydedilir. Hangi açıklamaların görüntülenebildiği PDF okuyucusuna göre değişebilir.
 - *Görünüm → Tüm notları gizle* notları geçici olarak gizler. Not rengi ve yazar adı *Ayarlar → Notlar*'dadır.
-- Bir **vurguya sağ tıklayınca** küçük bir menü açılır: *Vurguyu sil* ya da *Notlarıma kaydet*. Serbest çizim ve metin notu
-  sağ tıkla hemen silinir (Ctrl + Z geri getirir).
+- Bir **vurguya sağ tıklayınca** **Vurguyu sil** ve **Notlarıma kaydet** seçenekleri açılır. Serbest çizimi sağ tıkla
+  silebilir, Ctrl + Z ile geri getirebilirsiniz.
+
+#### PDF yorumları ve dosya ekleri
+
+- **PDF yorumu ekle** aracını seçip sayfada bir noktaya tıklayın. Mevcut yorumun simgesine tek tıkla metni açın.
+  Belge izin veriyorsa yorumu düzenleyebilir, simgesini aynı sayfada sürükleyebilir veya sağ tık menüsünden
+  **Görünüm** ile rengini ve simgesini değiştirebilirsiniz.
+- **Metin notu ekle** ile sayfada doğrudan görünen bir yazı kutusu yerleştirin. Kutuyu çift tıklayarak metni düzenleyin
+  veya kenarından sürükleyin. FolioPeek'te oluşturulan kutularda **Metne sığdır** ve **Renkli arka plan** seçenekleri var.
+- Bir metin parçasını işaretleyip sağ tıklayarak **Seçili metni değiştir** seçeneğini açın. Bir satırın içinde sağ
+  tıklayıp **Metin ekle** ile ekleme önerebilirsiniz. Öneriyi okumak için simgesine tıklayın. Sayfanın asıl metni korunur.
+- Bir noktaya sağ tıklayıp **Sayfaya dosya ekle** seçeneğiyle yerel bir dosya seçin. Mevcut bir eki dışarı çıkarmak
+  için simgesine tıklayıp **Farklı kaydet…** seçeneğini kullanın.
+- Silmek için yorum, not, öneri veya dosya eki üzerinde sağ tıklayın ve ilgili silme komutunu seçin. Bir değiştirme
+  önerisi silindiğinde ona bağlı çizgi de kalkar. Kaydetmeden önce Ctrl + Z ile geri alabilir, Ctrl + Y ile yineleyebilirsiniz.
+  Salt okunur belgelerde ve silmeye izin vermeyen açıklamalarda silme seçeneği gösterilmez.
 
 ### Notlarım
 
@@ -349,19 +364,34 @@ problem happens only with one file, write to me first and we will find a safe wa
 
 ### Notes
 
-- The toolbar and *Tools* menu offer **Highlight**, **Freehand ink**, **Eraser**, **Text note** and **Copy region to
-  clipboard**. The last tool copies the selected area as an image.
+- Use **Note and comment** on the toolbar to add a PDF comment, text note or text insertion suggestion. You can also use
+  **Highlight**, **Freehand ink**, **Eraser** and **Copy region to clipboard**.
 - Select **Freehand ink** and pick a colour in the toolbar above the page. Open **Thickness and tip** to adjust the
   thickness with the slider and choose a round or flat tip.
-- Choose **Eraser** between the pen and text note tools. **Whole stroke** removes a stroke you touch. In **Area**
+- Choose **Eraser** next to the pen. **Whole stroke** removes a stroke you touch. In **Area**
   mode, set the eraser size and drag over the part you want to remove. You can erase FolioPeek ink after saving and
   reopening the PDF.
 - Ctrl + Z undoes one erase gesture at a time. **Redo** appears in the drawing toolbar when an edit can be reapplied,
   and Ctrl + Y does the same. Saving the PDF clears the edit history.
-- Notes are saved as PDF annotations and also appear in readers such as Edge or Acrobat.
+- Notes are saved as PDF annotations. The annotations you can see depend on the reader.
 - *View → Hide all notes* hides them for a while. Note colours and the author name are in *Settings → Notes*.
-- **Right-clicking a highlight** opens a small menu: *Delete highlight* or *Save to my notes*. Freehand ink and text notes
-  are deleted at once with a right-click (Ctrl + Z brings them back).
+- Right-click a highlight for **Delete highlight** or **Save to my notes**. Right-click a freehand stroke to delete it.
+  Press Ctrl + Z to bring it back.
+
+#### PDF comments and page attachments
+
+- Choose **Add PDF comment** and click a point on the page. Single-click an existing icon to read the comment.
+  If the document allows editing, you can edit the comment, drag its icon within the page or right-click and choose
+  **Appearance** to change its colour and icon.
+- Choose **Add text note** to put a visible text box on the page. Double-click the box to edit it or drag it by an edge.
+  Notes made in FolioPeek offer **Fit to text** and **Tinted background**.
+- Select text and right-click for **Replace selected text**. Right-click within a line for **Insert text**. Click the mark to
+  read the suggestion. These annotations leave the original page text intact.
+- Right-click a point and choose **Attach file to page** to select a local file. To extract an attachment, click its icon
+  and choose **Save as…**.
+- Right-click a comment, note, suggestion or attachment and choose its delete command. Deleting a replacement
+  suggestion also removes its strikeout. Before saving, use Ctrl + Z to undo and Ctrl + Y to redo.
+  Delete options only appear when the document and annotation allow deletion.
 
 ### My notes
 

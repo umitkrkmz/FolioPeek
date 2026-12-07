@@ -9,6 +9,18 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.5.1 — 2026-12-07
+
+- **PDF yorumları.** Dosyaya gömülü simgeli yorumları tıklayarak okuyun. Yorum ekleyin, metnini düzenleyin, simgeyi aynı
+  sayfada sürükleyin veya yorumu silin. Mevcut simge rengi korunur. **Görünüm** menüsünden rengi ve simgeyi seçebilirsiniz.
+- **Metin notları ve düzeltme önerileri.** **Not ve yorum** menüsünden sayfaya görünür bir metin notu ekleyin.
+  Not kutusu metne göre boyutlanır. **Seçili metni değiştir** ve **Metin ekle** önerileri PDF açıklaması olarak kaydedilir.
+  Öneriyi silince ona bağlı işaret de kalkar. Sayfanın asıl metni korunur.
+- **Sayfaya dosya ekleme.** Dosyayı PDF sayfasına iliştirin. Ek simgesine tıklayıp **Farklı kaydet** ile bir kopyasını alın
+  veya eki sağ tık menüsünden PDF'den kaldırın.
+- **Kaydedilmemiş değişiklikler.** FolioPeek'in temasıyla gösterilen uyarı, sekme kapatırken dosya adını ve uygulamadan
+  çıkarken kaydedilmemiş belge sayısını gösterir.
+
 ### 1.5.0 — 2026-12-07
 
 - **Sesli okuma (ücretsiz).** Geçerli sayfayı veya seçili metni Windows'un yüklü sesleriyle çevrimdışı dinleyin.
@@ -105,6 +117,18 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.5.1 — 2026-12-07
+
+- **PDF comments.** Click an embedded comment icon to read it. Add, edit or delete a comment, or drag its icon within
+  the page. Existing icon colours are preserved. Use **Appearance** to change the colour or icon.
+- **Text notes and proofreading suggestions.** Use **Note and comment** to add a visible text note that fits its content.
+  **Replace selected text** and **Insert text** save suggestions as PDF annotations. Deleting a suggestion removes its mark.
+  The original page text stays intact.
+- **Page attachments.** Attach a file to a PDF page. Click its icon and choose **Save as** to extract a copy, or use the
+  right-click menu to remove the attachment from the PDF.
+- **Unsaved changes.** The themed prompt shows the file name when closing a tab and the number of unsaved documents
+  when exiting FolioPeek.
 
 ### 1.5.0 — 2026-12-07
 

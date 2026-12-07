@@ -36,6 +36,7 @@ ya da abonelik ödemeniz gerekmez.
 - **Yan yana okuma** ile çift sayfa görünümünü açın, kapağı tek gösterin ve isterseniz bir sıraya sığan sayfa sayısını yakınlaştırmaya göre ayarlayın.
 - **Sesli okuma** ile geçerli sayfayı veya seçili metni Windows'un yüklü sesleriyle çevrimdışı dinleyin. Okunan kelimeyi ekranda takip edin, hızı ve ses yüksekliğini ayarlayın.
 - **Not alma** için vurgulama, metin notu ve ayarlanabilir kalem. Rengi, kalınlığı ve ucu seçin. Çizginin tamamını veya bir bölümünü silin.
+- **PDF inceleme** için dosyaya gömülü yorumları okuyun ve düzenleyin, metin düzeltme önerileri bırakın ve sayfalara dosya iliştirin.
 - **Doldur ve imzala:** formları doldurun; imzanızı çizin, yazın ya da bir fotoğraftan ekleyin
 - **Birleştirme tuvali** ile PDF destelerini satırlara dizin, sayfaları desteler arasında sürükleyin ve **Çıktı sırası** panelinden dosyaları bulup taşıyın. Klasik listeyle de birleştirebilirsiniz.
 - **Sayfa düzenleme:** döndürün, sıralayın, silin, ayırın, başka PDF'lerden sayfa ekleyin
@@ -91,6 +92,7 @@ no subscription.
 - **Side-by-side reading** with an optional standalone cover and a page layout that can adjust the number of pages per row as you zoom.
 - **Read aloud** with installed Windows voices. Listen to the current page or selected text offline, follow the highlighted word and adjust speed and volume.
 - **Notes** with highlights, text notes and an adjustable pen. Choose its colour, thickness and tip, then erase all or part of a stroke.
+- **PDF review** lets you read and edit embedded comments, leave proofreading suggestions and attach files to pages.
 - **Fill and sign:** fill in forms; draw your signature, type it or add it from a photo
 - Arrange PDF decks in rows on the **merge board**, drag pages between decks, and use the **Output order** panel to find and move files. You can also merge with the classic list.
 - **Page editing:** rotate, reorder, delete, extract, insert pages from other PDFs
