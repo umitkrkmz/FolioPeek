@@ -1,6 +1,6 @@
 # FolioPeek — Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 2026-12-04
+Son güncelleme / Last updated: 2026-12-07
 
 [Türkçe](#türkçe) · [English](#english)
 

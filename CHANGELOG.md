@@ -9,7 +9,7 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
-### 1.5.0
+### 1.5.0 — 2026-12-07
 
 - **Sesli okuma (ücretsiz).** Geçerli sayfayı veya seçili metni Windows'un yüklü sesleriyle çevrimdışı dinleyin.
   Okunan kelimeyi ekranda takip edin, oynatmayı duraklatın ve hızı veya ses yüksekliğini ayarlayın.
@@ -106,7 +106,7 @@ Microsoft Store'daki ilk sürüm.
 
 ## English
 
-### 1.5.0
+### 1.5.0 — 2026-12-07
 
 - **Read aloud (free).** Listen to the current page or selected text offline with installed Windows voices.
   Follow the highlighted word, pause playback and adjust speed or volume.
