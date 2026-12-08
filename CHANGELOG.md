@@ -9,6 +9,20 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.6.0 — 2026-12-08
+
+- **Vurgulara ve işaretlere bağlı yorumlar.** Adobe Acrobat Reader veya diğer PDF okuyucularda vurgu, altı çizili, üstü çizili,
+  dalgalı çizgi, şekil, çizim veya damgalara eklenen yorumları okuyun ve düzenleyin; FolioPeek'teki vurgulara da yorum ekleyin.
+- **Tüm Yorumlar paneli (F6).** Belgedeki tüm yorum, işaret, düzeltme önerisi ve ekleri sayfaya göre gruplanmış sağ yan panelde
+  görün; arayın, filtreleyin, sıralayın, tek tıkla ilgili yere atlayıp parlatın veya çift tıkla açın.
+- **Yorum yanıtları ve inceleme durumu.** Yorumlara yanıt yazın, mevcut yanıt zincirlerini okuyun ve **Tamamlandı**, **Kabul edildi**,
+  **Reddedildi** ya da **İptal edildi** durumu atayın.
+- **Altı çizili, üstü çizili ve hızlı seçim çubuğu.** Metin seçtiğinizde hemen üstte açılan mini araç çubuğuyla tek tıkla vurgulayın,
+  altını/üstünü çizin, vurgulayarak yorum ekleyin veya kopyalayın.
+- **Hover önizleme ve tek tıkla inceleme özeti.** Sayfadaki yorum, düzeltme işareti ve eklerin üzerine fareyle gelince içeriğini
+  anında önizleyin. Panel başlığından tüm yorum, alıntı ve yanıtları temiz Markdown veya metin özeti olarak panoya kopyalayın ya da
+  dışa aktarın.
+
 ### 1.5.1 — 2026-12-07
 
 - **PDF yorumları.** Dosyaya gömülü simgeli yorumları tıklayarak okuyun. Yorum ekleyin, metnini düzenleyin, simgeyi aynı
@@ -117,6 +131,19 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.6.0 — 2026-12-08
+
+- **Comments on highlights and markups.** Read and edit comments attached to highlights, underlines, strikethroughs, squiggly lines,
+  shapes, ink drawings and stamps created in Adobe Acrobat Reader or other viewers, and attach comments to your own highlights.
+- **Comments side panel (F6).** View every comment, markup, proofreading suggestion and attachment grouped by page in a right-hand
+  panel with search, filters, sorting, click-to-jump highlighting and double-click to open.
+- **Threaded replies and review status.** Read and add replies and set a review status (**Completed**, **Accepted**, **Rejected** or
+  **Cancelled**).
+- **Underline, strikethrough and floating selection bar.** Select text to highlight, underline, strikethrough, highlight with a comment
+  or copy from a compact bar right above the selection.
+- **Hover previews and one-click review summary.** Hover over any comment, proofreading mark, commented highlight or page attachment
+  to preview it instantly. Copy or export all comments, quoted passages and replies as clean Markdown or plain text from the panel header.
 
 ### 1.5.1 — 2026-12-07
 

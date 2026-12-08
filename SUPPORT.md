@@ -72,8 +72,11 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 
 ### Notlar
 
-- Araç çubuğundaki **Not ve yorum** menüsünden PDF yorumu, metin notu veya metin ekleme önerisi ekleyebilirsiniz.
-  **Vurgula**, **Serbest çizim**, **Silgi** ve **Bölgeyi panoya kopyala** araçlarını da kullanabilirsiniz.
+- Araç çubuğundaki **Not ve yorum** menüsünden **Tüm yorumlar (F6)** panelini, PDF yorumu, metin notu veya metin ekleme önerisi
+  araçlarını açabilirsiniz. **Vurgula**, **Serbest çizim**, **Silgi** ve **Bölgeyi panoya kopyala** araçlarını da kullanabilirsiniz.
+- **Metin işaretleme ve hızlı seçim çubuğu:** sayfada metin seçtiğinizde seçimin hemen üstünde açılan çubuktan tek tıkla
+  **Vurgula**, **Altını çiz**, **Üstünü çiz**, **Vurgula ve yorum ekle** veya **Kopyala** işlemlerini yapabilirsiniz. Aynı
+  seçenekler sağ tık menüsünde de yer alır.
 - **Serbest çizim** aracını seçip sayfanın üstündeki çubuktan bir renk seçin. **Kalınlık ve uç** menüsünde kaydırıcıyla
   kalınlığı ayarlayın ve yuvarlak ya da düz ucu seçin.
 - Kalemin yanındaki **Silgi** aracını açın. **Çizginin tamamı** dokunduğunuz çizgiyi kaldırır. **Alan**
@@ -83,11 +86,24 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
   Ctrl + Y de aynı işlemi yapar. PDF'yi kaydettiğinizde düzenleme geçmişi sıfırlanır.
 - Notlar PDF açıklaması olarak kaydedilir. Hangi açıklamaların görüntülenebildiği PDF okuyucusuna göre değişebilir.
 - *Görünüm → Tüm notları gizle* notları geçici olarak gizler. Not rengi ve yazar adı *Ayarlar → Notlar*'dadır.
-- Bir **vurguya sağ tıklayınca** **Vurguyu sil** ve **Notlarıma kaydet** seçenekleri açılır. Serbest çizimi sağ tıkla
-  silebilir, Ctrl + Z ile geri getirebilirsiniz.
+- Bir **vurguya veya metin işaretine sağ tıklayınca** **Yorum ekle / düzenle**, **Görünüm**, **Notlarıma kaydet** ve silme
+  seçenekleri açılır. Serbest çizimi sağ tıkla silebilir, Ctrl + Z ile geri getirebilirsiniz.
 
-#### PDF yorumları ve dosya ekleri
+#### PDF yorumları, inceleme paneli (F6) ve dosya ekleri
 
+- **Yorumlar yan paneli (F6):** sağ üstteki yorum düğmesiyle, *Görünüm → Yorumlar paneli* ile veya **F6** tuşuyla açılır.
+  Belgedeki tüm yorumları, yorumlu vurguları, altı/üstü/dalgalı çizili metinleri, şekil/çizim/damga yorumlarını, düzeltme
+  önerilerini ve dosya eklerini sayfa sırasıyla listeler. Metin ve yanıtlarda arayabilir, tür/durum ve yazara göre
+  filtreleyebilir, sayfa/tarih/yazar/türe göre sıralayabilirsiniz. Bir karta tek tıkla ilgili yere gidip parlatır, çift
+  tıkla (veya **Düzenle** / **Farklı kaydet…** ile) kaydı açar.
+- **Fareyle hızlı önizleme:** sayfadaki bir yorum simgesi, yorumlu vurgu, düzeltme önerisi veya dosya ekinin üzerine fareyle
+  geldiğinizde yazar, tarih, yorum metni ve yanıt sayısı küçük bir önizleme kartında görünür; tıklayınca düzenleme penceresi açılır.
+- **Vurgu ve işaret yorumları:** Adobe Acrobat Reader ve diğer okuyucularda vurgu, altı çizili, üstü çizili, dalgalı çizgi,
+  şekil, kalem çizimi veya damga üzerine bırakılan yorumları okuyup düzenleyebilirsiniz. Kendi vurgularınıza da yorum ekleyebilirsiniz.
+- **Yanıt zinciri ve inceleme durumu:** bir yorum penceresinde veya F6 yan panelinde mevcut yanıtları okuyabilir, yeni yanıt
+  ekleyip silebilir ve yorum için **Tamamlandı**, **Kabul edildi**, **Reddedildi** veya **İptal edildi** durumu atayabilirsiniz.
+- **İnceleme özeti:** F6 panelinin üstündeki düğmelerle belgedeki tüm yorumları, alıntılanan metinleri, durumları ve yanıt
+  zincirlerini tek tıkla **panoya kopyalayabilir** veya Markdown (`.md`) / düz metin (`.txt`) olarak **dışa aktarabilirsiniz**.
 - **PDF yorumu ekle** aracını seçip sayfada bir noktaya tıklayın. Mevcut yorumun simgesine tek tıkla metni açın.
   Belge izin veriyorsa yorumu düzenleyebilir, simgesini aynı sayfada sürükleyebilir veya sağ tık menüsünden
   **Görünüm** ile rengini ve simgesini değiştirebilirsiniz.
@@ -96,8 +112,8 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 - Bir metin parçasını işaretleyip sağ tıklayarak **Seçili metni değiştir** seçeneğini açın. Bir satırın içinde sağ
   tıklayıp **Metin ekle** ile ekleme önerebilirsiniz. Öneriyi okumak için simgesine tıklayın. Sayfanın asıl metni korunur.
 - Bir noktaya sağ tıklayıp **Sayfaya dosya ekle** seçeneğiyle yerel bir dosya seçin. Mevcut bir eki dışarı çıkarmak
-  için simgesine tıklayıp **Farklı kaydet…** seçeneğini kullanın.
-- Silmek için yorum, not, öneri veya dosya eki üzerinde sağ tıklayın ve ilgili silme komutunu seçin. Bir değiştirme
+  için simgesine tıklayıp (veya F6 panelindeki **Farklı kaydet…** düğmesiyle) kaydedin.
+- Silmek için yorum, not, işaret, öneri veya dosya eki üzerinde sağ tıklayın ve ilgili silme komutunu seçin. Bir değiştirme
   önerisi silindiğinde ona bağlı çizgi de kalkar. Kaydetmeden önce Ctrl + Z ile geri alabilir, Ctrl + Y ile yineleyebilirsiniz.
   Salt okunur belgelerde ve silmeye izin vermeyen açıklamalarda silme seçeneği gösterilmez.
 
@@ -298,6 +314,7 @@ görünmüyorsa hangi uygulamada açtığınızı yazarak bildirin.
 | Ctrl + G | Sayfaya git |
 | Ctrl + + / Ctrl + -, Ctrl + 0 | Yakınlaştır / uzaklaştır, gerçek boyut |
 | F4 | Kenar çubuğu |
+| F6 | Yorumlar paneli |
 | Ctrl + , | Ayarlar |
 | Orta tık | Sayfada otomatik kaydırma; sekmede sekmeyi kapatma |
 
@@ -364,8 +381,11 @@ problem happens only with one file, write to me first and we will find a safe wa
 
 ### Notes
 
-- Use **Note and comment** on the toolbar to add a PDF comment, text note or text insertion suggestion. You can also use
-  **Highlight**, **Freehand ink**, **Eraser** and **Copy region to clipboard**.
+- Use **Note and comment** on the toolbar to open **All comments (F6)** or add a PDF comment, text note or text insertion
+  suggestion. You can also use **Highlight**, **Freehand ink**, **Eraser** and **Copy region to clipboard**.
+- **Text markups and floating selection bar:** selecting text on a page displays a compact bar above the selection to
+  **Highlight**, **Underline**, **Strikethrough**, **Highlight with comment** or **Copy** in one click. The same actions
+  are available from the right-click menu.
 - Select **Freehand ink** and pick a colour in the toolbar above the page. Open **Thickness and tip** to adjust the
   thickness with the slider and choose a round or flat tip.
 - Choose **Eraser** next to the pen. **Whole stroke** removes a stroke you touch. In **Area**
@@ -375,11 +395,25 @@ problem happens only with one file, write to me first and we will find a safe wa
   and Ctrl + Y does the same. Saving the PDF clears the edit history.
 - Notes are saved as PDF annotations. The annotations you can see depend on the reader.
 - *View → Hide all notes* hides them for a while. Note colours and the author name are in *Settings → Notes*.
-- Right-click a highlight for **Delete highlight** or **Save to my notes**. Right-click a freehand stroke to delete it.
-  Press Ctrl + Z to bring it back.
+- Right-click a **highlight or text markup** for **Add / Edit comment**, **Appearance**, **Save to my notes** or delete.
+  Right-click a freehand stroke to delete it. Press Ctrl + Z to bring it back.
 
-#### PDF comments and page attachments
+#### PDF comments, review panel (F6) and page attachments
 
+- **Comments side panel (F6):** open it from the top-right comments button, *View → Comments panel*, or **F6**.
+  Lists every comment, commented highlight, underline, strikethrough, squiggly markup, shape/ink/stamp comment, proofreading
+  suggestion and page attachment grouped by page. Search text and replies, filter by kind/status or author, and sort by
+  page, date, author or kind. Single-click a card to jump and glow the target on the page; double-click (or use **Edit** /
+  **Save as…**) to open it.
+- **Hover previews:** hover over any comment icon, commented highlight, proofreading mark or page attachment on the page to
+  preview the author, date, text and reply count instantly; click to open the full thread and edit.
+- **Comments on highlights and markups:** read and edit comments attached to highlights, underlines, strikethroughs,
+  squiggly lines, shapes, ink drawings or stamps created in Adobe Acrobat Reader and other viewers, or attach comments to
+  your own highlights.
+- **Threaded replies and review status:** read existing replies, add or delete replies, and set a review status
+  (**Completed**, **Accepted**, **Rejected** or **Cancelled**) from the comment dialog or the F6 panel.
+- **Review summary:** use the buttons at the top of the F6 panel to **copy** all comments, quoted passages, statuses and
+  reply threads to the clipboard or **export** them as Markdown (`.md`) or plain text (`.txt`).
 - Choose **Add PDF comment** and click a point on the page. Single-click an existing icon to read the comment.
   If the document allows editing, you can edit the comment, drag its icon within the page or right-click and choose
   **Appearance** to change its colour and icon.
@@ -388,8 +422,8 @@ problem happens only with one file, write to me first and we will find a safe wa
 - Select text and right-click for **Replace selected text**. Right-click within a line for **Insert text**. Click the mark to
   read the suggestion. These annotations leave the original page text intact.
 - Right-click a point and choose **Attach file to page** to select a local file. To extract an attachment, click its icon
-  and choose **Save as…**.
-- Right-click a comment, note, suggestion or attachment and choose its delete command. Deleting a replacement
+  (or use **Save as…** in the F6 panel).
+- Right-click a comment, note, markup, suggestion or attachment and choose its delete command. Deleting a replacement
   suggestion also removes its strikeout. Before saving, use Ctrl + Z to undo and Ctrl + Y to redo.
   Delete options only appear when the document and annotation allow deletion.
 
@@ -589,6 +623,7 @@ Use *Settings → General → Default PDF app* to open Windows settings and choo
 | Ctrl + G | Go to page |
 | Ctrl + + / Ctrl + -, Ctrl + 0 | Zoom in / out, actual size |
 | F4 | Sidebar |
+| F6 | Comments panel |
 | Ctrl + , | Settings |
 | Middle click | Autoscroll on a page; closes a tab on a tab |
 

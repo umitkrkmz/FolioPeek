@@ -35,8 +35,8 @@ ya da abonelik ödemeniz gerekmez.
 - **Hızlı okuma** için sekmeler, içindekiler, Özgün, Koyu ve Sepya okuma modları. Ctrl + F ile bir belgede veya açık olan tüm PDF'lerde arayın ve eşleşen metne gidin.
 - **Yan yana okuma** ile çift sayfa görünümünü açın, kapağı tek gösterin ve isterseniz bir sıraya sığan sayfa sayısını yakınlaştırmaya göre ayarlayın.
 - **Sesli okuma** ile geçerli sayfayı veya seçili metni Windows'un yüklü sesleriyle çevrimdışı dinleyin. Okunan kelimeyi ekranda takip edin, hızı ve ses yüksekliğini ayarlayın.
-- **Not alma** için vurgulama, metin notu ve ayarlanabilir kalem. Rengi, kalınlığı ve ucu seçin. Çizginin tamamını veya bir bölümünü silin.
-- **PDF inceleme** için dosyaya gömülü yorumları okuyun ve düzenleyin, metin düzeltme önerileri bırakın ve sayfalara dosya iliştirin.
+- **Not alma** için vurgulama, altı çizili, üstü çizili, metin notu ve ayarlanabilir kalem. Metin seçince açılan hızlı çubukla tek tıkla işaretleyin veya yorum ekleyin; çizginin tamamını veya bir bölümünü silin.
+- **PDF inceleme (F6)** için **Tüm Yorumlar** yan panelinde vurgu, işaret, gömülü yorum, yanıt zinciri, durum ve sayfa eklerini tek yerden arayın, filtreleyin, yanıtlayın, fareyle önizleyin ve inceleme özetini tek tıkla Markdown/TXT olarak kopyalayın.
 - **Doldur ve imzala:** formları doldurun; imzanızı çizin, yazın ya da bir fotoğraftan ekleyin
 - **Birleştirme tuvali** ile PDF destelerini satırlara dizin, sayfaları desteler arasında sürükleyin ve **Çıktı sırası** panelinden dosyaları bulup taşıyın. Klasik listeyle de birleştirebilirsiniz.
 - **Sayfa düzenleme:** döndürün, sıralayın, silin, ayırın, başka PDF'lerden sayfa ekleyin
@@ -91,8 +91,8 @@ no subscription.
 - **Fast reading** with tabs, bookmarks and Original, Dark and Sepia reading modes. Press Ctrl + F to search one document or all open PDFs and jump to the matching text.
 - **Side-by-side reading** with an optional standalone cover and a page layout that can adjust the number of pages per row as you zoom.
 - **Read aloud** with installed Windows voices. Listen to the current page or selected text offline, follow the highlighted word and adjust speed and volume.
-- **Notes** with highlights, text notes and an adjustable pen. Choose its colour, thickness and tip, then erase all or part of a stroke.
-- **PDF review** lets you read and edit embedded comments, leave proofreading suggestions and attach files to pages.
+- **Notes** with highlights, underlines, strikethroughs, text notes and an adjustable pen. Mark text or add a comment in one click from the floating selection bar, or erase all or part of a stroke.
+- **PDF review (F6)** brings all highlights, markups, embedded comments, threaded replies, statuses and page attachments into one **Comments** side panel with search, filters, hover previews and one-click Markdown/TXT review summaries.
 - **Fill and sign:** fill in forms; draw your signature, type it or add it from a photo
 - Arrange PDF decks in rows on the **merge board**, drag pages between decks, and use the **Output order** panel to find and move files. You can also merge with the classic list.
 - **Page editing:** rotate, reorder, delete, extract, insert pages from other PDFs
