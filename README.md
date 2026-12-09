@@ -32,14 +32,15 @@ ya da abonelik ödemeniz gerekmez.
 
 ### Ücretsiz, sınırsız
 
-- **Hızlı okuma** için sekmeler, içindekiler, Özgün, Koyu ve Sepya okuma modları. Ctrl + F ile bir belgede veya açık olan tüm PDF'lerde arayın ve eşleşen metne gidin.
-- **Yan yana okuma** ile çift sayfa görünümünü açın, kapağı tek gösterin ve isterseniz bir sıraya sığan sayfa sayısını yakınlaştırmaya göre ayarlayın.
+- **Hızlı okuma** için sekmeler, içindekiler, belge içi bağlantı canlı önizlemesi, **Tam ekran (`F11`)**, **Sayfaya sığdır (`Ctrl + 9`)**, geçici görünüm döndürme ve Özgün, Koyu, Sepya okuma modları. Ctrl + F ile bir belgede veya açık olan tüm PDF'lerde arayın ve eşleşen metne gidin.
+- **Yan yana ve bölünmüş okuma** ile çift sayfa görünümünü açın, kapağı tek gösterin, sayfa sayısını otomatik ayarlayın ya da aynı belgede üst/alt veya yan yana bağımsız **bölünmüş görünüm** kullanın.
 - **Sesli okuma** ile geçerli sayfayı veya seçili metni Windows'un yüklü sesleriyle çevrimdışı dinleyin. Okunan kelimeyi ekranda takip edin, hızı ve ses yüksekliğini ayarlayın.
 - **Not alma** için vurgulama, altı çizili, üstü çizili, metin notu ve ayarlanabilir kalem. Metin seçince açılan hızlı çubukla tek tıkla işaretleyin veya yorum ekleyin; çizginin tamamını veya bir bölümünü silin.
 - **PDF inceleme (F6)** için **Tüm Yorumlar** yan panelinde vurgu, işaret, gömülü yorum, yanıt zinciri, durum ve sayfa eklerini tek yerden arayın, filtreleyin, yanıtlayın, fareyle önizleyin ve inceleme özetini tek tıkla Markdown/TXT olarak kopyalayın.
-- **Doldur ve imzala:** formları doldurun; imzanızı çizin, yazın ya da bir fotoğraftan ekleyin
+- **Belge ekleri ve çevrimdışı dijital imza doğrulama:** sol panelde belgeye gömülü dosya eklerini (`/EmbeddedFiles`) yönetin; gömülü PAdES imzaları ve eşlik eden harici `.pdf.p7s` imza dosyalarını internete bağlanmadan doğrulayın.
+- **Doldur ve imzala:** metin, onay kutusu, açılır liste ve seçim listesi formlarını doldurun; imzanızı ya da parafınızı çizin, yazın veya fotoğraftan ekleyin; hızlı işaretler (`✓ ✕ • ○`) ve isteğe bağlı Windows DPAPI şifreli yerel imza kasasını kullanın.
 - **Birleştirme tuvali** ile PDF destelerini satırlara dizin, sayfaları desteler arasında sürükleyin ve **Çıktı sırası** panelinden dosyaları bulup taşıyın. Klasik listeyle de birleştirebilirsiniz.
-- **Sayfa düzenleme:** döndürün, sıralayın, silin, ayırın, başka PDF'lerden sayfa ekleyin
+- **Sayfa düzenleme:** döndürün, sıralayın, silin, ayırın, başka PDF'lerden sayfa ekleyin; tek ya da çoklu sayfayı sol panelden doğrudan Masaüstüne veya diğer uygulamalara sürükleyip temiz PDF olarak aktarın.
 - **Görsellerden PDF** oluştururken seçilebilir ve aranabilir yazı ekleyin. Windows'ta yüklü bir yazı tanıma dili gerekir. PDF sayfalarını PNG veya JPEG olarak dışa aktarın.
 - **Belge özellikleri (Ctrl + D):** başlık, yazar, oluşturan uygulama gibi gizli bilgileri görün
 - **Web'de ara:** seçili metni sağ tıkla Bing, Google ya da DuckDuckGo'da arayın
@@ -88,14 +89,15 @@ no subscription.
 
 ### Free, without limits
 
-- **Fast reading** with tabs, bookmarks and Original, Dark and Sepia reading modes. Press Ctrl + F to search one document or all open PDFs and jump to the matching text.
-- **Side-by-side reading** with an optional standalone cover and a page layout that can adjust the number of pages per row as you zoom.
+- **Fast reading** with tabs, bookmarks, live internal link previews, **Full Screen (`F11`)**, **Fit Page (`Ctrl + 9`)**, temporary view rotation and Original, Dark and Sepia modes. Press Ctrl + F to search one document or all open PDFs and jump to the matching text.
+- **Side-by-side and Split View** with an optional standalone cover, automatic pages per row, or independent horizontal/vertical dual-pane scrolling in the same PDF.
 - **Read aloud** with installed Windows voices. Listen to the current page or selected text offline, follow the highlighted word and adjust speed and volume.
 - **Notes** with highlights, underlines, strikethroughs, text notes and an adjustable pen. Mark text or add a comment in one click from the floating selection bar, or erase all or part of a stroke.
 - **PDF review (F6)** brings all highlights, markups, embedded comments, threaded replies, statuses and page attachments into one **Comments** side panel with search, filters, hover previews and one-click Markdown/TXT review summaries.
-- **Fill and sign:** fill in forms; draw your signature, type it or add it from a photo
+- **Document attachments & offline digital signature verification:** manage embedded document attachments (`/EmbeddedFiles`) in the left sidebar and verify embedded PAdES or companion `.pdf.p7s` digital signatures completely offline.
+- **Fill and sign:** fill text, checkbox, dropdown and list form fields; draw, type or import signatures and initials; place quick marks (`✓ ✕ • ○`) and optionally save signatures in a Windows DPAPI encrypted local vault.
 - Arrange PDF decks in rows on the **merge board**, drag pages between decks, and use the **Output order** panel to find and move files. You can also merge with the classic list.
-- **Page editing:** rotate, reorder, delete, extract, insert pages from other PDFs
+- **Page editing:** rotate, reorder, delete, extract, insert pages from other PDFs, or drag single and multi-selected thumbnails straight to your Desktop or other apps as a clean PDF.
 - Add selectable, searchable text with **Images to PDF**. This requires a text recognition language installed in Windows. Export PDF pages as PNG or JPEG.
 - **Document properties (Ctrl + D):** see hidden details such as title, author and the app that created the file
 - **Search the web:** right-click selected text to search it on Bing, Google or DuckDuckGo

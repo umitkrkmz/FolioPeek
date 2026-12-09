@@ -56,16 +56,20 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
   dosya adı ve sayfa numarasıyla gösterilir. Tek PDF kalırsa arama metni korunur.
 - **Eşleşmeye gitmek** için arama kutusundaki okları kullanın veya sonuç listesinden bir öğe seçin. Arama alanında
   Aşağı / Yukarı okları da çalışır. F3 sonraki, Shift + F3 önceki eşleşmeye gider. Esc aramayı kapatır.
-- **Yakınlaştırma:** Ctrl + fare tekerleği ya da Ctrl + + / Ctrl + -; Ctrl + 0 gerçek boyut (%100);
-  *Görünüm → Sayfa genişliğine sığdır*.
-- **Gezinme:** Ctrl + G ile sayfaya gidin; F4 kenar çubuğunu (küçük resimler ve içindekiler) açıp kapatır.
+- **Yakınlaştırma ve görünüm:** Ctrl + fare tekerleği ya da Ctrl + + / Ctrl + -; **Ctrl + 0** gerçek boyut (%100);
+  **Ctrl + 9** sayfaya sığdır; *Görünüm → Sayfa genişliğine sığdır*. **F11** tam ekran modunu açıp kapatır (çıkmak için `Esc`
+  veya fareyi üst kenara getirin). **Ctrl + Shift + + / -** yalnızca ekran görünümünü geçici olarak döndürür (dosyayı değiştirmez).
+  *Görünüm → Bölünmüş görünüm* ile aynı belgede iki farklı bölümü üst/alt veya yan yana bağımsız kaydırabilirsiniz.
+- **Gezinme:** Ctrl + G ile sayfaya gidin; F4 kenar çubuğunu (küçük resimler, içindekiler, arama sonuçları ve belge ekleri) açıp kapatır.
   Sayfada orta tık otomatik kaydırmayı başlatır.
 - **Metin kopyalamak:** metni seçip Ctrl + C; *Düzen → Bu sayfadaki tüm metni seç* (Ctrl + A).
 - **Sesli okuma** için *Sayfa → Bu sayfayı sesli oku* seçeneğini açın veya sağ tık menüsünden **Seçili metni sesli oku** komutunu kullanın.
   Okunan kelime sayfada vurgulanır. Okuma çubuğundan duraklatabilir, sürdürebilir, durdurabilir ve hızı ya da ses yüksekliğini
   ayarlayabilirsiniz. *Ayarlar → Okuma → Sesli okuma* bölümünde Windows'ta yüklü sesleri seçip deneyebilirsiniz.
-- **PDF bağlantıları.** Onay penceresinde web bağlantısının alan adı ve kopyalanabilir tam adresi görünür. Basit bir
-  e-posta bağlantısı alıcıyı gösterir. **Tarayıcıda aç** veya **E-posta uygulamasını aç** ile devam edin. Onay ayarını
+- **PDF bağlantıları ve iç bağlantı canlı önizleme.** Belge içi bir bağlantının (`/GoTo`, `/Dest`) üzerine fareyle geldiğinizde
+  hedef sayfanın ilgili bölümü yerel olarak önizlenir (`Alt` basılıyken anında açılır; *Ayarlar → Okuma → İç bağlantı önizlemesi*
+  altından kapatılabilir). Web bağlantılarında önizleme yapılmaz; onay penceresinde alan adı ve kopyalanabilir tam adres görünür.
+  Basit bir e-posta bağlantısı alıcıyı gösterir. **Tarayıcıda aç** veya **E-posta uygulamasını aç** ile devam edin. Onay ayarını
   *Ayarlar → Okuma → Web bağlantılarını açmadan önce sor* bölümünde bulabilirsiniz.
 - **Web'de aramak:** metni seçip sağ tıklayın → *Bing ile ara: "…"*. Arama varsayılan tarayıcınızda açılır; arama motorunu
   *Ayarlar → Okuma → Web'de arama*'dan seçin (Bing, Google, DuckDuckGo). Seçimin en fazla ilk 200 karakteri aranır.
@@ -111,8 +115,14 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
   veya kenarından sürükleyin. FolioPeek'te oluşturulan kutularda **Metne sığdır** ve **Renkli arka plan** seçenekleri var.
 - Bir metin parçasını işaretleyip sağ tıklayarak **Seçili metni değiştir** seçeneğini açın. Bir satırın içinde sağ
   tıklayıp **Metin ekle** ile ekleme önerebilirsiniz. Öneriyi okumak için simgesine tıklayın. Sayfanın asıl metni korunur.
-- Bir noktaya sağ tıklayıp **Sayfaya dosya ekle** seçeneğiyle yerel bir dosya seçin. Mevcut bir eki dışarı çıkarmak
-  için simgesine tıklayıp (veya F6 panelindeki **Farklı kaydet…** düğmesiyle) kaydedin.
+- Bir noktaya sağ tıklayıp **Sayfaya dosya ekle** seçeneğiyle yerel bir dosya seçin. Belge düzeyi ekler (`/EmbeddedFiles`) ve
+  sayfa ekleri sol kenar çubuğundaki **Ekler** sekmesinde bir arada listelenir; buradan **Farklı kaydet…** ile çıkarabilir,
+  *Dosya → Belge eki ekle…* ile yeni belge eki ekleyebilir veya kaldırabilirsiniz.
+- **Çevrimdışı dijital imza doğrulama:** Gömülü dijital imzalı (PAdES) bir PDF açıldığında veya aynı klasörde eşlik eden harici
+  `.pdf.p7s` (ayrık CAdES/PKCS#7) imza dosyası bulunduğunda üstte imza durum çubuğu görünür. **Ayrıntılar…** (veya *Dosya →
+  Dijital imzalar…*) penceresinde imzalayan, sertifika veren, tarih, belge bütünlüğü (değiştirildi mi?) ve yerel Windows sertifika
+  durumu gösterilir; **Sertifikayı Windows'ta göster…** ile Windows'un kendi sertifika penceresi açılır. Doğrulama tamamen
+  çevrimdışıdır (internetten CRL/OCSP sorgulanmaz).
 - Silmek için yorum, not, işaret, öneri veya dosya eki üzerinde sağ tıklayın ve ilgili silme komutunu seçin. Bir değiştirme
   önerisi silindiğinde ona bağlı çizgi de kalkar. Kaydetmeden önce Ctrl + Z ile geri alabilir, Ctrl + Y ile yineleyebilirsiniz.
   Salt okunur belgelerde ve silmeye izin vermeyen açıklamalarda silme seçeneği gösterilmez.
@@ -133,13 +143,16 @@ ve dışa aktarmak her zaman ücretsizdir).
 
 ### Doldur ve imzala
 
-- **Form doldurmak:** formlu PDF'lerde alanlar sayfanın üstünde doldurulabilir kutular olarak görünür; yazın, kutucukları
-  işaretleyin ve kaydedin.
-- **İmza eklemek:** araç çubuğunda **İmzala** ya da *Araçlar → İmza ekle…*. İmzanızı **çizin**, adınızı **yazıp** bir el
-  yazısı seçin ya da bir **görselden** (fotoğraf, tarama) ekleyin. Yerleştirdikten sonra taşıyıp boyutlandırabilirsiniz.
-- **Tarih ve metin:** *Araçlar → Bugünün tarihini ekle* ve *Metin ekle…*.
-- İmza bilgisayarda saklanmaz; uygulama açıkken **Son imzayı kullan** ile yeniden eklenebilir. Kaydettiğinizde imza
-  sayfanın parçası olur.
+- **Form doldurmak:** formlu PDF'lerde metin kutuları, onay kutuları, seçim düğmeleri, açılır listeler (**ComboBox**) ve seçim
+  listeleri (**ListBox**) sayfanın üstünde doğrudan doldurulabilir; seçin, yazın ve kaydedin.
+- **İmza ve paraf eklemek:** araç çubuğunda **İmzala** ya da *Araçlar → İmza ekle…*. İmzanızı veya **parafınızı** **çizin**,
+  **yazıp** bir el yazısı seçin ya da bir **görselden** (fotoğraf, tarama) ekleyin. Yerleştirdikten sonra taşıyıp boyutlandırabilirsiniz.
+- **Hızlı işaretler, tarih ve metin:** **İmzala** menüsünden hızlı form sembolleri (`✓`, `✕`, `•`, `○`), **Bugünün tarihini ekle**
+  ve **Metin ekle…** ekleyebilirsiniz.
+- **İsteğe bağlı yerel imza kasası:** Varsayılan olarak imzalarınız diske kaydedilmez. İsterseniz imza penceresinde *"Bu bilgisayarda
+  sakla (şifreli)"* kutusunu işaretleyerek imzalarınızı Windows DPAPI ile şifreli olarak saklayabilir ve *Kayıtlı* sekmesinden
+  yeniden kullanabilirsiniz. Kayıtlı imzaları dilediğiniz zaman İmza penceresinden veya *Ayarlar → Notlar → Kayıtlı imzalar*
+  bölümünden tek tıkla silebilirsiniz. Kaydettiğinizde imza sayfanın parçası olur.
 
 ### Birleştirme
 
@@ -159,7 +172,9 @@ Birleştirmede içindekiler, belge içi bağlantılar, form alanları ve notlar 
 
 - *Sayfa* menüsünde ve kenar çubuğundaki küçük resimlerde: **Sola / Sağa döndür**, **Sayfayı sil**, sıralama,
   **Sayfa ekle…** (başka PDF'lerden) ve **Sayfaları yeni PDF olarak ayır…**.
-- Kenar çubuğunda birden çok sayfa seçip birlikte işlem yapabilirsiniz.
+- Kenar çubuğunda `Ctrl` veya `Shift` ile birden çok sayfa seçip birlikte işlem yapabilirsiniz.
+- **Masaüstüne sayfa çekme:** Sol kenar çubuğundan tek bir küçük resmi veya çoklu seçilmiş sayfaları doğrudan Masaüstüne, bir
+  klasöre ya da WhatsApp, e-posta, tarayıcı gibi uygulamalara sürükleyip bırakarak anında temiz bir PDF dosyası oluşturabilirsiniz.
 
 ### Görseller
 
@@ -279,8 +294,10 @@ Yazdırma penceresinde *Daha fazla ayar → Ölçek*'ten *Kağıda sığdır*'ı
 <details>
 <summary><b>İmzam kaydedildi mi?</b></summary>
 
-Hayır. İmza yalnızca uygulama açıkken bellekte tutulur ve uygulamayı kapatınca silinir. Bir belgeye yerleştirip
-kaydettiğinizde o belgenin parçası olur.
+Varsayılan olarak hayır — imza yalnızca uygulama açıkken bellekte tutulur ve uygulamayı kapatınca silinir. Ancak imza
+penceresinde isteğe bağlı *"Bu bilgisayarda sakla (şifreli)"* seçeneğini işaretlerseniz yalnızca bu bilgisayarda, Windows DPAPI
+ile şifreli olarak saklanır. Kayıtlı imzaları dilediğiniz zaman İmza penceresinden veya *Ayarlar → Notlar* bölümünden tek tıkla
+silebilirsiniz. Bir belgeye yerleştirip kaydettiğinizde o belgenin parçası olur.
 </details>
 
 <details>
@@ -313,8 +330,11 @@ görünmüyorsa hangi uygulamada açtığınızı yazarak bildirin.
 | Esc | Aramayı veya otomatik kaydırmayı kapat |
 | Ctrl + G | Sayfaya git |
 | Ctrl + + / Ctrl + -, Ctrl + 0 | Yakınlaştır / uzaklaştır, gerçek boyut |
+| Ctrl + 9 | Sayfaya sığdır |
+| Ctrl + Shift + + / Ctrl + Shift + - | Geçici görünüm döndürme (belgeyi değiştirmez) |
 | F4 | Kenar çubuğu |
 | F6 | Yorumlar paneli |
+| F11 | Tam ekran aç / kapat |
 | Ctrl + , | Ayarlar |
 | Orta tık | Sayfada otomatik kaydırma; sekmede sekmeyi kapatma |
 
@@ -366,16 +386,21 @@ problem happens only with one file, write to me first and we will find a safe wa
   numbers. If only one PDF remains, the query carries over to that document.
 - To **jump to matching text**, use the arrows in Find or select a result. The Down and Up arrow keys also work while
   the find field has focus. F3 goes to the next match, Shift + F3 goes to the previous match, and Esc closes Find.
-- **Zoom:** Ctrl + mouse wheel or Ctrl + + / Ctrl + -; Ctrl + 0 actual size (100%); *View → Fit page width*.
-- **Moving around:** Ctrl + G goes to a page; F4 shows or hides the sidebar (thumbnails and bookmarks). Middle click
-  on a page starts autoscroll.
+- **Zoom and views:** Ctrl + mouse wheel or Ctrl + + / Ctrl + -; **Ctrl + 0** actual size (100%); **Ctrl + 9** fit page;
+  *View → Fit page width*. Press **F11** for Full Screen (`Esc` or move to the top edge to exit). **Ctrl + Shift + + / -**
+  rotates the view temporarily without modifying the file. Use *View → Split view* to scroll two parts of the same PDF
+  independently (horizontal or vertical).
+- **Moving around:** Ctrl + G goes to a page; F4 shows or hides the sidebar (thumbnails, bookmarks, search results and
+  attachments). Middle click on a page starts autoscroll.
 - **Copying text:** select it and press Ctrl + C; *Edit → Select all text on this page* (Ctrl + A).
 - **Read aloud:** choose *Page → Read this page aloud*, or right-click a selection and choose **Read selected text aloud**.
   The current word is highlighted on the page. Use the playback bar to pause, resume, stop or adjust speed and volume.
   Choose and preview installed Windows voices under *Settings → Reading → Read aloud*.
-- **Links in PDFs.** The confirmation dialog shows the domain and full copyable address for web links. A simple email
-  link shows the recipient. Choose **Open in browser** or **Open email app** to continue. Find the confirmation setting
-  under *Settings → Reading → Ask before opening web links*.
+- **Links in PDFs and live internal link preview.** Hover over an internal link (`/GoTo`, `/Dest`) to preview the target section
+  locally (hold `Alt` for instant preview; toggleable under *Settings → Reading → Internal link preview*). Web links never trigger
+  previews; their confirmation dialog shows the domain and full copyable address. A simple email link shows the recipient. Choose
+  **Open in browser** or **Open email app** to continue. Find the confirmation setting under *Settings → Reading → Ask before
+  opening web links*.
 - **Searching the web:** select text, right-click → *Search Bing for "…"*. The search opens in your default browser; choose
   the engine in *Settings → Reading → Web search* (Bing, Google, DuckDuckGo). At most the first 200 characters are searched.
 
@@ -421,8 +446,14 @@ problem happens only with one file, write to me first and we will find a safe wa
   Notes made in FolioPeek offer **Fit to text** and **Tinted background**.
 - Select text and right-click for **Replace selected text**. Right-click within a line for **Insert text**. Click the mark to
   read the suggestion. These annotations leave the original page text intact.
-- Right-click a point and choose **Attach file to page** to select a local file. To extract an attachment, click its icon
-  (or use **Save as…** in the F6 panel).
+- Right-click a point and choose **Attach file to page** to select a local file. Document-level embedded files (`/EmbeddedFiles`)
+  and page attachments appear together in the left sidebar's **Attachments** tab, where you can extract (**Save as…**), add
+  (*File → Add document attachment…*) or remove them.
+- **Offline digital signature verification:** when you open a PDF with embedded PAdES digital signatures or a companion detached
+  `.pdf.p7s` (CAdES/PKCS#7) signature file in the same folder, a signature status bar appears at the top. Open **Details…** (or
+  *File → Digital signatures…*) to inspect the signer, issuer, timestamp, integrity status and local Windows trust state, or click
+  **View certificate in Windows…** to open Windows' native certificate viewer. Verification is strictly offline (no online CRL/OCSP
+  queries).
 - Right-click a comment, note, markup, suggestion or attachment and choose its delete command. Deleting a replacement
   suggestion also removes its strikeout. Before saving, use Ctrl + Z to undo and Ctrl + Y to redo.
   Delete options only appear when the document and annotation allow deletion.
@@ -443,12 +474,16 @@ notes are always free).
 
 ### Fill and sign
 
-- **Filling in forms:** in PDFs with forms, the fields show as boxes on the page; type, tick the boxes and save.
-- **Adding a signature:** **Sign** in the toolbar or *Tools → Add signature…*. **Draw** your signature, **type** your
-  name and pick a handwriting style, or add it from a **picture** (a photo or a scan). Move and resize it after placing it.
-- **Date and text:** *Tools → Add today's date* and *Add text…*.
-- Your signature is not stored on your PC; while the app is open, **Use last signature** adds it again. When you save,
-  the signature becomes part of the page.
+- **Filling in forms:** in PDFs with forms, text boxes, checkboxes, radio buttons, dropdowns (**ComboBox**) and list boxes
+  (**ListBox**) appear directly on the page; select, type and save.
+- **Adding a signature or initials:** **Sign** in the toolbar or *Tools → Add signature…*. **Draw** your signature or **initials**,
+  **type** with a handwriting style, or add from a **picture** (a photo or a scan). Move and resize it after placing it.
+- **Quick marks, date and text:** use the **Sign** menu to place quick Fill-and-Sign marks (`✓`, `✕`, `•`, `○`), **Add today's
+  date** or **Add text…**.
+- **Optional local signature vault:** by default, signatures are not stored on disk. If you opt in by checking *"Save on this PC
+  (encrypted)"* in the Sign dialog, signatures are encrypted locally with Windows DPAPI and shown in the *Saved* tab. You can
+  delete saved signatures anytime from the Sign dialog or under *Settings → Notes → Saved signatures*. When you save the PDF,
+  placed signatures become part of the page.
 
 ### Merging
 
@@ -468,7 +503,9 @@ Merging keeps bookmarks, links inside the document, form fields and notes.
 
 - In the *Page* menu and on the sidebar thumbnails: **Rotate left / right**, **Delete page**, reordering,
   **Insert pages…** (from other PDFs) and **Extract pages as a new PDF…**.
-- Choose several pages in the sidebar to work on them together.
+- Hold `Ctrl` or `Shift` to select several pages in the sidebar and act on them together.
+- **Drag pages out to Desktop:** drag a single thumbnail or multi-selected thumbnails straight from the left sidebar onto your
+  Desktop, a folder, email or chat apps to export them immediately as a clean PDF.
 
 ### Images
 
@@ -588,8 +625,10 @@ margins. The preview shows exactly what will be printed.
 <details>
 <summary><b>Is my signature saved?</b></summary>
 
-No. It is kept in memory only while the app is open and is gone when you close it. Once you place it in a document and
-save, it becomes part of that document.
+By default, no — it is kept in memory only while the app is open and cleared when you close it. If you explicitly check
+*"Save on this PC (encrypted)"* in the Sign dialog, it is stored locally encrypted with Windows DPAPI. You can delete saved
+signatures anytime from the Sign dialog or under *Settings → Notes*. Once placed in a document and saved, it becomes part of
+that document.
 </details>
 
 <details>
@@ -622,8 +661,11 @@ Use *Settings → General → Default PDF app* to open Windows settings and choo
 | Esc | Close find or stop autoscroll |
 | Ctrl + G | Go to page |
 | Ctrl + + / Ctrl + -, Ctrl + 0 | Zoom in / out, actual size |
+| Ctrl + 9 | Fit page |
+| Ctrl + Shift + + / Ctrl + Shift + - | Temporary view rotation (does not modify the file) |
 | F4 | Sidebar |
 | F6 | Comments panel |
+| F11 | Toggle full screen |
 | Ctrl + , | Settings |
 | Middle click | Autoscroll on a page; closes a tab on a tab |
 
