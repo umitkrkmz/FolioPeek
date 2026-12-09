@@ -9,6 +9,25 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.8.0 — 2026-12-09
+
+- **Birleştirme tuvali projeleri (`.folioboard`).** Tuvaldeki kaynak PDF'leri, deste sırasını, seçili sayfaları ve döndürmeleri
+  yerel proje dosyası olarak kaydedip daha sonra kaldığınız yerden devam edin (parolalar asla diske yazılmaz). Taşınan veya eksik
+  kaynak dosyaları tek tıkla yeniden bağlayın (aynı klasördeki kardeş dosyalar otomatik eşleştirilir).
+- **Boş sayfa ekleme, kayıpsız kırpma (`CropBox`) ve otomatik PDF bölme.** Geçerli sayfa boyutuna uyumlu veya A4/Letter
+  (Dikey/Yatay) boş sayfalar ekleyin (`Ctrl + Z / Y` destekli). 8 tutamaçlı görsel önizleme ve mm girişiyle sayfaları kayıpsız
+  kırpın, dilediğiniz zaman tek tıkla sıfırlayın. Belgeyi her *N* sayfada bir, üst düzey içindekiler (bookmark) başlıklarına
+  göre veya özel sayfa aralıklarıyla (`1-3; 4-8; 9-`) otomatik çoklu PDF'lere bölün.
+- **Klasörde çevrimdışı PDF arama (`Ctrl + Shift + F`) ve sekme sürükle-sıralama.** Seçtiğiniz klasör ve alt klasörlerdeki
+  PDF metinleri ile yorum/yanıtlarında çevrimdışı arayın; bir sonuca tıkladığınızda ilgili PDF sekmede açılıp eşleşen metin
+  parlatılır. Açık PDF sekmelerini tarayıcılardaki gibi tutup sağa/sola sürükleyerek sıralayın.
+- **Pro — Teslim paketi (Birleştirme Tuvali 2.0).** Tuvaldeki bağlı belgeleri isteğe bağlı kapak sayfası, 20+ bölümde otomatik
+  sayfalanan tıklanabilir `/GoTo` içindekiler tablosu, kaynak yer imlerini koruyan hiyerarşik PDF yer imleri ve isteğe bağlı
+  bölüm ayırıcı/sayfa numaralarıyla tek teslim PDF'sine dönüştürün.
+- **Pro — Portal boyutuna sığdır (hedef MB sıkıştırma ve maks. MB bölme).** `1 / 2 / 5 / 10 MB` veya özel hedef boyut belirleyin;
+  isteğinize göre uyarlanabilir (en yüksek okunabilir kalite + PowerPoint/Word `/ICCBased` görsel desteği) veya **yalnızca
+  kayıpsız** modu seçin. Tek dosya hedefe sığmazsa tek tıkla her parçası hedefin altında olacak şekilde otomatik bölün.
+
 ### 1.7.0 — 2026-12-09
 
 - **Belge ekleri paneli (`/Names/EmbeddedFiles`).** PDF kataloğuna gömülü dosyaları ve sayfa eklerini sol kenar çubuğundaki
@@ -148,6 +167,25 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.8.0 — 2026-12-09
+
+- **Merge Board projects (`.folioboard`).** Save Merge Board sources, deck order, page selections and rotations as a local JSON
+  project file and resume anytime (passwords are never saved). Missing or moved source PDFs can be relinked in one click with
+  automatic sibling matching in the same folder.
+- **Blank pages, lossless `CropBox` cropping and automatic PDF splitting.** Insert blank pages matching the current page or
+  A4/Letter (with full `Ctrl + Z / Y` undo/redo). Crop pages losslessly using an interactive 8-handle preview and millimeter
+  inputs, with one-click reset back to `/MediaBox`. Split PDFs automatically every *N* pages, by top-level bookmarks, or by
+  custom ranges (`1-3; 4-8; 9-`).
+- **Offline Search in Folder (`Ctrl + Shift + F`) and drag-to-reorder tabs.** Search PDF text, comments and replies across a
+  local folder and its subfolders completely offline; clicking any result opens that PDF at the matched page and highlights the
+  hit. Drag open PDF tabs left or right in the title bar to reorder them like a browser.
+- **Pro — Delivery package (Merge Board 2.0).** Build a packaged PDF from linked board documents with a custom cover page,
+  auto-paginated clickable `/GoTo` Table of Contents, hierarchical bookmarks (nesting source outlines under each section),
+  optional section divider pages and footer page numbers.
+- **Pro — Fit to portal size (target MB compression & max-MB split).** Pick `1 / 2 / 5 / 10 MB` or a custom target size in
+  adaptive (highest readable quality, now including `/ICCBased` Office/PowerPoint images) or **lossless-only** mode; if a
+  single file cannot fit, split it into parts under the size limit in one click.
 
 ### 1.7.0 — 2026-12-09
 

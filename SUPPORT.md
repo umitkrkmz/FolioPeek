@@ -51,9 +51,11 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 - **Sayfa düzeni** için *Görünüm → Sayfa düzeni → İki sayfa yan yana* seçeneğini açın. **Kapağı tek göster** ilk sayfayı
   ayrı tutar. **Sayfa sayısını otomatik ayarla** ile yakınlaştırma ve pencere genişliğine göre bir sıraya sığan sayfa
   sayısı değişir. Düzen değişirken okuduğunuz sayfa görünürde kalır.
-- **Arama** için Ctrl + F'ye basın veya büyütece tıklayın. İki veya daha fazla PDF açıkken **Bu belge** ve
-  **Açık olan tüm belgeler** seçenekleri görünür. Varsayılan **Bu belge** kapsamıdır. Tüm belgelerde ararken sonuçlar
-  dosya adı ve sayfa numarasıyla gösterilir. Tek PDF kalırsa arama metni korunur.
+- **Arama** için `Ctrl + F`'ye basın (tek belge veya açık tüm PDF'ler) ya da **`Ctrl + Shift + F`** (*Düzen → Klasörde ara…*)
+  ile seçtiğiniz bir klasör ve alt klasörlerindeki tüm PDF'lerin metin ve yorumlarında çevrimdışı arayın. Bir sonuca
+  tıkladığınızda ilgili PDF sekmede açılır ve eşleşen alan parlatılır.
+- **Sekmeleri sıralama:** açık PDF sekmelerini tarayıcılardaki gibi sol tıkla basılı tutup sağa veya sola sürükleyerek
+  sıralayabilirsiniz.
 - **Eşleşmeye gitmek** için arama kutusundaki okları kullanın veya sonuç listesinden bir öğe seçin. Arama alanında
   Aşağı / Yukarı okları da çalışır. F3 sonraki, Shift + F3 önceki eşleşmeye gider. Esc aramayı kapatır.
 - **Yakınlaştırma ve görünüm:** Ctrl + fare tekerleği ya da Ctrl + + / Ctrl + -; **Ctrl + 0** gerçek boyut (%100);
@@ -165,13 +167,20 @@ ve dışa aktarmak her zaman ücretsizdir).
   X seçili sayfalardan yeni deste yapar; R / Shift + R döndürür; Delete çıkarır.
 - **Otomatik dizilim** desteleri satırlara dizer. Araç çubuğundaki **Çıktı sırası** panelini açarak dosya adına göre arayın,
   çıktı sayfalarını kontrol edin ve desteleri hedef sıraya taşıyın. Eklenemeyen dosyalar listelenir.
+- **Proje kaydetme ve yeniden açma (`.folioboard`):** araç çubuğundaki **Proje ▾** menüsünden tuval çalışmanızı yerel
+  `.folioboard` proje dosyası olarak kaydedip daha sonra *Dosya → Tuval projesi aç…* (veya sürükle-bırak) ile kaldığınız
+  yerden devam edebilirsiniz. Taşınan kaynak PDF'ler tek tıkla yeniden bağlanır; parolalar diske yazılmaz.
+- **Teslim paketi… (Pro):** tuvaldeki bağlı belgelerden kapak sayfası, tıklanabilir `/GoTo` içindekiler tablosu, iç içe
+  otomatik yer imleri ve isteğe bağlı bölüm ayırıcı/sayfa numaralarıyla tek teslim PDF'si üretir.
 
 Birleştirmede içindekiler, belge içi bağlantılar, form alanları ve notlar korunur.
 
 ### Sayfa düzenleme
 
 - *Sayfa* menüsünde ve kenar çubuğundaki küçük resimlerde: **Sola / Sağa döndür**, **Sayfayı sil**, sıralama,
-  **Sayfa ekle…** (başka PDF'lerden) ve **Sayfaları yeni PDF olarak ayır…**.
+  **Sayfa ekle…** (başka PDF'lerden), **Boş sayfa ekle…** (`Ctrl + Z / Y` destekli), **Sayfaları kırp…** (görsel çerçeveli
+  kayıpsız `CropBox` + tek tıkla sıfırlama), **Sayfaları yeni PDF olarak ayır…** ve **PDF'yi böl…** (her N sayfada bir,
+  üst düzey içindekilere göre veya özel aralıklarla).
 - Kenar çubuğunda `Ctrl` veya `Shift` ile birden çok sayfa seçip birlikte işlem yapabilirsiniz.
 - **Masaüstüne sayfa çekme:** Sol kenar çubuğundan tek bir küçük resmi veya çoklu seçilmiş sayfaları doğrudan Masaüstüne, bir
   klasöre ya da WhatsApp, e-posta, tarayıcı gibi uygulamalara sürükleyip bırakarak anında temiz bir PDF dosyası oluşturabilirsiniz.
@@ -228,9 +237,12 @@ Pro, iş belgeleriyle uğraşanlar için **tek seferlik** bir satın almadır; a
   - **Yazı tanıma** Windows'un yüklü yazı tanıma dillerini kullanır. *Bu sayfanın yazısını kopyala* ile sayfa metnini alın.
     *Seçili alanda yazı tanı* ile sayfada bir kutu çizin. Sonuç penceresinden metni panoya kopyalayabilir veya Notlarım'a kaydedebilirsiniz.
     *Taranmış PDF'i aranabilir yap…* görünmez ve seçilebilir bir metin katmanı ekler. Yüklü dilleri *Ayarlar → Yazı tanıma* bölümünde görebilirsiniz.
-  - **PDF'yi sıkıştır…** penceresinde **Kaliteyi koru**, **Dengeli** veya **En küçük dosya** ayarını seçip **Sıkıştır** düğmesine basın.
-    **Kaliteyi koru** görsellerin çözünürlüğünü korur. Diğer iki ayar büyük görselleri küçültebilir. Dosya boyutu azalırsa
-    **Kopyayı kaydet…** görünür. Dijital imzalı bir PDF, imzasını korumak için sıkıştırılmaz.
+  - **PDF'yi sıkıştır…** penceresinde **Kaliteyi koru**, **Dengeli**, **En küçük dosya** veya **Portal boyutuna sığdır (hedef MB)**
+    seçeneklerinden birini seçin. Hedef MB modunda `1/2/5/10 MB` veya özel bir sınır belirleyebilir, isterseniz **Yalnızca kayıpsız
+    sıkıştır** kutusunu işaretleyebilirsiniz. Tek dosya hedef boyuta sığmazsa **`… sınırına göre böl…`** düğmesiyle tek tıkla
+    hedefin altındaki parçalara bölebilirsiniz. Dijital imzalı bir PDF, imzasını korumak için sıkıştırılmaz.
+  - **Teslim paketi… (Birleştirme Tuvali):** tuvaldeki bağlı belgeleri kapak sayfası, tıklanabilir içindekiler tablosu,
+    otomatik yer imleri, bölüm ayırıcılar ve sayfa numaralarıyla düzenli bir teslim PDF'sine dönüştürür.
   - **Parola ve gizlilik:** belgeyi parolayla koruyun (AES-128), parolayı kaldırın ya da başlık, yazar gibi gizli
     bilgileri silin. Hepsi yeni bir kopya kaydeder; açık belge değişmez.
   - **Filigran ve sayfa numarası:** filigran, sayfa numarası, üst ve alt bilgi; önizlemeli.
@@ -327,6 +339,7 @@ görünmüyorsa hangi uygulamada açtığınızı yazarak bildirin.
 | Ctrl + Z / Ctrl + Y | Geri al / Yinele |
 | Ctrl + C / Ctrl + A | Kopyala / Bu sayfadaki tüm metni seç |
 | Ctrl + F, F3 / Shift + F3 | Bul, sonraki / önceki eşleşme |
+| Ctrl + Shift + F | Klasörde PDF ara (çevrimdışı) |
 | Esc | Aramayı veya otomatik kaydırmayı kapat |
 | Ctrl + G | Sayfaya git |
 | Ctrl + + / Ctrl + -, Ctrl + 0 | Yakınlaştır / uzaklaştır, gerçek boyut |
@@ -381,9 +394,10 @@ problem happens only with one file, write to me first and we will find a safe wa
 - To read facing pages, choose *View → Page layout → Two pages side by side*. **Show cover page alone** gives the
   first page its own row. **Adjust pages per row automatically** changes how many pages fit based on zoom and window
   width while keeping the page you are reading in view.
-- Press Ctrl + F or click the magnifier to **search**. With two or more PDFs open, choose **This document** or
-  **All open documents**. **This document** is the default. Results from an all-document search show file names and page
-  numbers. If only one PDF remains, the query carries over to that document.
+- Press `Ctrl + F` or click the magnifier to **search** this document or all open documents, or press **`Ctrl + Shift + F`**
+  (*Edit → Search in folder…*) to search text and comments offline across every PDF in a folder and its subfolders. Clicking a
+  result opens the PDF in a tab and flashes the matching text.
+- **Reordering tabs:** drag open PDF tabs left or right with the left mouse button to reorder them, just like browser tabs.
 - To **jump to matching text**, use the arrows in Find or select a result. The Down and Up arrow keys also work while
   the find field has focus. F3 goes to the next match, Shift + F3 goes to the previous match, and Esc closes Find.
 - **Zoom and views:** Ctrl + mouse wheel or Ctrl + + / Ctrl + -; **Ctrl + 0** actual size (100%); **Ctrl + 9** fit page;
@@ -496,13 +510,19 @@ Two ways, both free:
   or unlinks it; X makes a new deck from the chosen pages; R / Shift + R turns them; Delete removes them.
 - **Tidy up** arranges decks in rows. Open the **Output order** panel from the toolbar to search by file name, check the
   output pages and move decks to a target position. Files that could not be added are listed.
+- **Board projects (`.folioboard`):** use the **Project ▾** menu to save your board locally and resume later via
+  *File → Open board project…* (or drag-and-drop). Moved source PDFs can be relinked in one click; passwords are never saved.
+- **Delivery package… (Pro):** turns linked decks on the board into a packaged PDF with a custom cover page, clickable `/GoTo`
+  Table of Contents, nested bookmarks, optional section dividers and footer page numbers.
 
 Merging keeps bookmarks, links inside the document, form fields and notes.
 
 ### Page editing
 
 - In the *Page* menu and on the sidebar thumbnails: **Rotate left / right**, **Delete page**, reordering,
-  **Insert pages…** (from other PDFs) and **Extract pages as a new PDF…**.
+  **Insert pages…** (from other PDFs), **Insert blank page…** (with `Ctrl + Z / Y`), **Crop pages…** (interactive lossless
+  `CropBox` with one-click reset), **Extract pages as a new PDF…** and **Split PDF…** (every N pages, by top-level bookmarks
+  or custom ranges).
 - Hold `Ctrl` or `Shift` to select several pages in the sidebar and act on them together.
 - **Drag pages out to Desktop:** drag a single thumbnail or multi-selected thumbnails straight from the left sidebar onto your
   Desktop, a folder, email or chat apps to export them immediately as a clean PDF.
@@ -559,9 +579,12 @@ Pro is a **one-time** purchase for people who work with business documents; ther
   - **Text recognition** uses installed Windows recognition languages. Use *Copy this page's text* to extract the page text.
     With *Recognise text in an area*, draw a box on the page and choose **Copy text** or **Save to my notes**.
     *Make a scanned PDF searchable…* adds an invisible, selectable text layer. See installed languages under *Settings → Text recognition*.
-  - **Compress PDF…** offers **Preserve quality**, **Balanced** and **Smallest file**. Select a preset and click **Compress**.
-    **Preserve quality** keeps image resolution. The other presets can shrink large images. **Save a copy…** appears when
-    compression reduces the file size. Digitally signed PDFs are skipped to preserve their signatures.
+  - **Compress PDF…** offers **Preserve quality**, **Balanced**, **Smallest file** and **Fit to portal size (target MB)**.
+    In target MB mode, pick `1/2/5/10 MB` or a custom size (with an optional **Lossless only** checkbox). When a single file
+    cannot fit, use **`Split to fit …`** to split automatically into parts under the size limit. Digitally signed PDFs are
+    skipped to preserve their signatures.
+  - **Delivery package… (Merge Board):** exports linked decks with a cover page, clickable Table of Contents, automatic nested
+    bookmarks, optional section dividers and footer page numbers.
   - **Password & privacy:** protect the document with a password (AES-128), remove a password, or delete hidden details
     such as title and author. Each saves a new copy; the open document does not change.
   - **Watermark & page numbers:** watermarks, page numbers, headers and footers, with a preview.
@@ -658,6 +681,7 @@ Use *Settings → General → Default PDF app* to open Windows settings and choo
 | Ctrl + Z / Ctrl + Y | Undo / Redo |
 | Ctrl + C / Ctrl + A | Copy / Select all text on this page |
 | Ctrl + F, F3 / Shift + F3 | Find, next / previous match |
+| Ctrl + Shift + F | Search PDFs in folder (offline) |
 | Esc | Close find or stop autoscroll |
 | Ctrl + G | Go to page |
 | Ctrl + + / Ctrl + -, Ctrl + 0 | Zoom in / out, actual size |
