@@ -9,6 +9,28 @@ FolioPeek is [in the Microsoft Store](https://apps.microsoft.com/detail/9N345C2X
 
 ## Türkçe
 
+### 1.9.0 — 2026-12-10
+
+- **İnceleme şekilleri, belirtme kutusu (callout), damgalar ve biçimlendirilebilir metin notları.** Dikdörtgen (`/Square`),
+  daire (`/Circle`), çizgi ve ok (`/Line`), belirtme çizgili metin (`/FreeTextCallout`) ve hazır/dinamik tarihli damgalar
+  (`/Stamp` — *Onaylandı, Taslak, Gizli, İncelendi, Kopya*; bağımsız tarih/saat/yazar anahtarları ve özel alt satır düzenleme)
+  ekleyin. Metin notlarında yazı boyutu, metin rengi, dolgu (şeffaf dahil) ve çerçeve seçin; tüm öğeler **F6 Yorumlar**
+  panelinde listelenir.
+- **Paylaşım için vektör düzleştirme (*Flatten Copy*).** *Dosya → Paylaşım için düzleştir…* (veya *Sayfa* menüsü) ile form
+  alanlarını, vurguları, çizimleri, şekilleri, metin notlarını ve damgaları metin aranabilirliğini, bağlantıları ve içindekileri
+  koruyarak sayfa içeriğine vektör olarak gömüp salt okunur yeni bir PDF kopyası kaydedin (isteğe bağlı yapışkan yorum ve yanıt
+  temizliğiyle; asıl dosya değişmez).
+- **İçindekiler (Bookmark) düzenleyici (Ücretsiz).** Sol kenar çubuğundan (yer imi olmayan PDF'lerde *Görünüm → İçindekiler*
+  ile açarak) geçerli sayfaya yer imi ve alt başlık ekleyin, yeniden adlandırın, hedef sayfayı güncelleyin, yukarı/aşağı taşıyın,
+  girintileyin/dışarı çıkarın veya silin (`Ctrl + Z / Y` destekli).
+- **Pro — Gizlilik Röntgeni (*Privacy X-Ray* / Göndermeden Önce Kontrol).** PDF'yi paylaşmadan önce %100 çevrimdışı tarayarak
+  **siyah kutu veya uygulanmamış `/Redact` altında kalmış seçilebilir gizli metinleri (sahte karartma riski)**, gömülü
+  JavaScript/otomatik eylemleri, gizli meta veri/XMP/`/PieceInfo` kayıtlarını, belge ve sayfa eklerini, yapışkan yorumları ve
+  düzenlenebilir form alanlarını görün; tek tıkla doğrulanmış **temiz teslim kopyası** oluşturun.
+- **Pro — Bates numaralandırma.** *Filigran, sayfa numarası ve Bates* penceresinde önek, başlangıç numarası, sıfır doldurma
+  (`4–8` basamak), sonek, 6 kenar konumu ve özel sayfa aralığıyla ardışık Bates damgaları ekleyin; büyütülebilir canlı önizlemeyle
+  köşeleri netçe kontrol edin.
+
 ### 1.8.0 — 2026-12-09
 
 - **Birleştirme tuvali projeleri (`.folioboard`).** Tuvaldeki kaynak PDF'leri, deste sırasını, seçili sayfaları ve döndürmeleri
@@ -167,6 +189,25 @@ Microsoft Store'daki ilk sürüm.
 ---
 
 ## English
+
+### 1.9.0 — 2026-12-10
+
+- **Review shapes, callouts, rubber stamps & styled text notes.** Place standard PDF rectangles (`/Square`), ellipses
+  (`/Circle`), lines and arrows (`/Line`), callouts (`/FreeTextCallout`) and preset/dynamic dated rubber stamps (`/Stamp` —
+  *Approved, Draft, Confidential, Reviewed, Copy* with independent date/time/author toggles and custom subtitle editing). Style
+  FreeText notes with font size, text color, fill (including transparent) and border; all items integrate with the **F6 Comments**
+  panel.
+- **Vector Flatten Copy for sharing.** Use *File → Flatten copy for sharing…* (or the *Page* menu) to bake interactive form
+  fields, highlights, drawings, shapes, text boxes and stamps into page content as vectors while keeping text searchable and
+  preserving links and bookmarks (with optional sticky comment/reply removal; your original file stays untouched).
+- **Bookmark Editor (Free).** Add bookmarks and child headings at the current page directly in the sidebar (open *View →
+  Bookmarks* even on PDFs without existing outlines), rename, update target pages, reorder, indent/outdent or delete with full
+  `Ctrl + Z / Y` undo/redo.
+- **Pro — Privacy X-Ray (pre-send audit).** Scan PDFs 100% locally before sharing to catch **fake redactions (selectable text
+  trapped under solid dark boxes or unapplied `/Redact` marks)**, embedded JavaScript/auto-actions, hidden metadata/XMP/`/PieceInfo`,
+  document & page attachments, sticky comments and editable form fields, then generate a verified **clean delivery copy** in one click.
+- **Pro — Bates numbering.** Add sequential Bates stamps inside *Watermark, page numbers & Bates* with custom prefix, start
+  number, zero-padded digits (`4–8`), suffix, six edge positions, custom page ranges and a click-to-enlarge live preview.
 
 ### 1.8.0 — 2026-12-09
 

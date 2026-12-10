@@ -62,8 +62,7 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
   **Ctrl + 9** sayfaya sığdır; *Görünüm → Sayfa genişliğine sığdır*. **F11** tam ekran modunu açıp kapatır (çıkmak için `Esc`
   veya fareyi üst kenara getirin). **Ctrl + Shift + + / -** yalnızca ekran görünümünü geçici olarak döndürür (dosyayı değiştirmez).
   *Görünüm → Bölünmüş görünüm* ile aynı belgede iki farklı bölümü üst/alt veya yan yana bağımsız kaydırabilirsiniz.
-- **Gezinme:** Ctrl + G ile sayfaya gidin; F4 kenar çubuğunu (küçük resimler, içindekiler, arama sonuçları ve belge ekleri) açıp kapatır.
-  Sayfada orta tık otomatik kaydırmayı başlatır.
+- **Gezinme ve İçindekiler düzenleyici:** Ctrl + G ile sayfaya gidin; F4 kenar çubuğunu (küçük resimler, içindekiler, arama sonuçları ve belge ekleri) açıp kapatır. *Görünüm → İçindekiler* ile yer imi bulunmayan PDF'lerde bile içindekiler sekmesini açabilir; **Geçerli sayfaya ekle…**, `⋯` veya sağ tık menüsüyle alt başlık ekleme, yeniden adlandırma, hedef sayfayı güncelleme, yukarı/aşağı taşıma, girintileme/çıkarma ve silme işlemlerini (`Ctrl + Z / Y` destekli) ücretsiz yapabilirsiniz. Sayfada orta tık otomatik kaydırmayı başlatır.
 - **Metin kopyalamak:** metni seçip Ctrl + C; *Düzen → Bu sayfadaki tüm metni seç* (Ctrl + A).
 - **Sesli okuma** için *Sayfa → Bu sayfayı sesli oku* seçeneğini açın veya sağ tık menüsünden **Seçili metni sesli oku** komutunu kullanın.
   Okunan kelime sayfada vurgulanır. Okuma çubuğundan duraklatabilir, sürdürebilir, durdurabilir ve hızı ya da ses yüksekliğini
@@ -78,8 +77,7 @@ dosyada çıkıyorsa önce bana yazın, birlikte güvenli bir yol buluruz.
 
 ### Notlar
 
-- Araç çubuğundaki **Not ve yorum** menüsünden **Tüm yorumlar (F6)** panelini, PDF yorumu, metin notu veya metin ekleme önerisi
-  araçlarını açabilirsiniz. **Vurgula**, **Serbest çizim**, **Silgi** ve **Bölgeyi panoya kopyala** araçlarını da kullanabilirsiniz.
+- Araç çubuğundaki **Not ve yorum** menüsünden **Tüm yorumlar (F6)** panelini, PDF yorumu, **biçimlendirilebilir metin notu** (yazı boyutu, metin/dolgu/çerçeve rengi), **inceleme şekilleri** (dikdörtgen, daire, çizgi, ok), **belirtme kutusu (callout)**, **hazır ve tarihli damgalar** (*Onaylandı, Taslak, Gizli, İncelendi, Kopya*; bağımsız tarih/saat/yazar ve özel alt satır) veya metin ekleme önerisi araçlarını açabilirsiniz. **Vurgula**, **Serbest çizim**, **Silgi** ve **Bölgeyi panoya kopyala** araçlarını da kullanabilirsiniz.
 - **Metin işaretleme ve hızlı seçim çubuğu:** sayfada metin seçtiğinizde seçimin hemen üstünde açılan çubuktan tek tıkla
   **Vurgula**, **Altını çiz**, **Üstünü çiz**, **Vurgula ve yorum ekle** veya **Kopyala** işlemlerini yapabilirsiniz. Aynı
   seçenekler sağ tık menüsünde de yer alır.
@@ -155,6 +153,9 @@ ve dışa aktarmak her zaman ücretsizdir).
   sakla (şifreli)"* kutusunu işaretleyerek imzalarınızı Windows DPAPI ile şifreli olarak saklayabilir ve *Kayıtlı* sekmesinden
   yeniden kullanabilirsiniz. Kayıtlı imzaları dilediğiniz zaman İmza penceresinden veya *Ayarlar → Notlar → Kayıtlı imzalar*
   bölümünden tek tıkla silebilirsiniz. Kaydettiğinizde imza sayfanın parçası olur.
+- **Paylaşım için vektör düzleştirme (*Dosya → Paylaşım için düzleştir…*):** Etkileşimli form alanlarını, vurguları, çizimleri,
+  şekilleri, metin notlarını ve damgaları metin aranabilirliğini, bağlantıları ve içindekileri koruyarak sayfa içeriğine vektör
+  olarak gömer ve salt okunur yeni bir PDF kopyası kaydeder (isteğe bağlı yapışkan yorum/yanıt temizliğiyle; asıl dosya değişmez).
 
 ### Birleştirme
 
@@ -234,6 +235,10 @@ Pro, iş belgeleriyle uğraşanlar için **tek seferlik** bir satın almadır; a
     seçip sağ tıkladığınızda **Seçili metni karart** seçeneğini de kullanabilirsiniz. **Karartmayı uygula…** işaretli içeriği
     kaldırır, sonucu yeni bir PDF'ye kaydeder ve denetler. İşaretli sayfalar görüntüye dönüşür. Alanın dışındaki metin
     aranabilir, bağlantılar tıklanabilir kalır.
+  - **Gizlilik Röntgeni…** belgeyi göndermeden önce %100 yerel tarar: siyah kutu altında kalmış seçilebilir gizli metin
+    (sahte karartma), gömülü JavaScript/otomatik eylem, gizli meta veri/XMP/`/PieceInfo`, dosya ekleri, yapışkan yorumlar ve
+    düzenlenebilir form/not katmanlarını listeler; tek tıkla doğrulanmış **temiz teslim kopyası** oluşturur. Otomatik tarama
+    yardımcı bir ön kontroldür; hassas belgeleri paylaşmadan önce oluşturulan kopyayı gözle kontrol etmeniz önerilir.
   - **Yazı tanıma** Windows'un yüklü yazı tanıma dillerini kullanır. *Bu sayfanın yazısını kopyala* ile sayfa metnini alın.
     *Seçili alanda yazı tanı* ile sayfada bir kutu çizin. Sonuç penceresinden metni panoya kopyalayabilir veya Notlarım'a kaydedebilirsiniz.
     *Taranmış PDF'i aranabilir yap…* görünmez ve seçilebilir bir metin katmanı ekler. Yüklü dilleri *Ayarlar → Yazı tanıma* bölümünde görebilirsiniz.
@@ -245,7 +250,8 @@ Pro, iş belgeleriyle uğraşanlar için **tek seferlik** bir satın almadır; a
     otomatik yer imleri, bölüm ayırıcılar ve sayfa numaralarıyla düzenli bir teslim PDF'sine dönüştürür.
   - **Parola ve gizlilik:** belgeyi parolayla koruyun (AES-128), parolayı kaldırın ya da başlık, yazar gibi gizli
     bilgileri silin. Hepsi yeni bir kopya kaydeder; açık belge değişmez.
-  - **Filigran ve sayfa numarası:** filigran, sayfa numarası, üst ve alt bilgi; önizlemeli.
+  - **Filigran, sayfa numarası ve Bates:** filigran, sayfa numarası, ardışık **Bates numaralandırma** (önek, başlangıç, sıfır
+    doldurma, sonek, özel sayfa aralığı), üst ve alt bilgi; büyütülebilir canlı önizlemeyle.
   - **Meta veri düzenleme:** *Belge özellikleri* penceresinde.
 
 ### Gizlilik
@@ -404,8 +410,10 @@ problem happens only with one file, write to me first and we will find a safe wa
   *View → Fit page width*. Press **F11** for Full Screen (`Esc` or move to the top edge to exit). **Ctrl + Shift + + / -**
   rotates the view temporarily without modifying the file. Use *View → Split view* to scroll two parts of the same PDF
   independently (horizontal or vertical).
-- **Moving around:** Ctrl + G goes to a page; F4 shows or hides the sidebar (thumbnails, bookmarks, search results and
-  attachments). Middle click on a page starts autoscroll.
+- **Moving around & Bookmark editor:** Ctrl + G goes to a page; F4 shows or hides the sidebar (thumbnails, bookmarks, search results and
+  attachments). Use *View → Bookmarks* to open the Bookmarks tab even on PDFs that have no outline yet; use **Add current page…**, `⋯`, or
+  right-click to add child items, rename, point to the current page, move up/down, indent/outdent, or delete (`Ctrl + Z / Y` undo/redo) —
+  included free. Middle click on a page starts autoscroll.
 - **Copying text:** select it and press Ctrl + C; *Edit → Select all text on this page* (Ctrl + A).
 - **Read aloud:** choose *Page → Read this page aloud*, or right-click a selection and choose **Read selected text aloud**.
   The current word is highlighted on the page. Use the playback bar to pause, resume, stop or adjust speed and volume.
@@ -420,8 +428,10 @@ problem happens only with one file, write to me first and we will find a safe wa
 
 ### Notes
 
-- Use **Note and comment** on the toolbar to open **All comments (F6)** or add a PDF comment, text note or text insertion
-  suggestion. You can also use **Highlight**, **Freehand ink**, **Eraser** and **Copy region to clipboard**.
+- Use **Note and comment** on the toolbar to open **All comments (F6)** or add a PDF comment, **styled text note** (font size,
+  text/fill/border colors), **review shapes** (rectangle, ellipse, line, arrow), **callouts**, **preset & dated rubber stamps**
+  (*Approved, Draft, Confidential, Reviewed, Copy* with independent date/time/author toggles and custom subtitle) or text
+  insertion suggestions. You can also use **Highlight**, **Freehand ink**, **Eraser** and **Copy region to clipboard**.
 - **Text markups and floating selection bar:** selecting text on a page displays a compact bar above the selection to
   **Highlight**, **Underline**, **Strikethrough**, **Highlight with comment** or **Copy** in one click. The same actions
   are available from the right-click menu.
@@ -498,6 +508,9 @@ notes are always free).
   (encrypted)"* in the Sign dialog, signatures are encrypted locally with Windows DPAPI and shown in the *Saved* tab. You can
   delete saved signatures anytime from the Sign dialog or under *Settings → Notes → Saved signatures*. When you save the PDF,
   placed signatures become part of the page.
+- **Flatten copy for sharing (*File → Flatten copy for sharing…*):** bakes interactive form fields, highlights, drawings,
+  shapes, text boxes and stamps into page content as vectors while keeping text searchable and preserving links and bookmarks
+  (with optional sticky comment/reply removal; your original file stays untouched).
 
 ### Merging
 
@@ -576,6 +589,10 @@ Pro is a **one-time** purchase for people who work with business documents; ther
   - Use **Redact** to drag over the areas to hide, or select text and choose **Redact selected text** from the context menu.
     Right-click a mark to remove it. **Apply redaction…** removes the marked content, saves the result to a new PDF and
     verifies it. Marked pages become images. Text outside the marked areas stays searchable and links remain clickable.
+  - **Privacy X-Ray…** scans a PDF 100% locally before sharing: detects selectable text hidden under solid dark boxes (fake
+    redactions), embedded JavaScript/auto-actions, hidden metadata/XMP/`/PieceInfo`, document & page attachments, sticky
+    comments and editable form/annotation layers, then creates a verified **clean delivery copy** in one click. Automated
+    scanning is a pre-send aid; always review sensitive documents before sharing.
   - **Text recognition** uses installed Windows recognition languages. Use *Copy this page's text* to extract the page text.
     With *Recognise text in an area*, draw a box on the page and choose **Copy text** or **Save to my notes**.
     *Make a scanned PDF searchable…* adds an invisible, selectable text layer. See installed languages under *Settings → Text recognition*.
@@ -587,7 +604,8 @@ Pro is a **one-time** purchase for people who work with business documents; ther
     bookmarks, optional section dividers and footer page numbers.
   - **Password & privacy:** protect the document with a password (AES-128), remove a password, or delete hidden details
     such as title and author. Each saves a new copy; the open document does not change.
-  - **Watermark & page numbers:** watermarks, page numbers, headers and footers, with a preview.
+  - **Watermark, page numbers & Bates:** watermarks, page numbers, sequential **Bates numbering** (prefix, start number,
+    zero-padded digits, suffix, custom ranges), headers and footers, with a click-to-enlarge live preview.
   - **Metadata editing:** in the *Document properties* window.
 
 ### Privacy
